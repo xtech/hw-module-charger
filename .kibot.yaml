@@ -67,6 +67,7 @@ outputs:
       output: '%f_%i_jlc.%x'
       conf:
         ref_separator: ','
+        group_fields: ['Part', 'Part Lib', 'Value', 'Footprint', 'Footprint Lib', 'JLC']
         hide_pcb_info: true
         columns:
           - field: Value
