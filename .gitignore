@@ -35,3 +35,5 @@ components/extern/tmp/
 
 release/
 production/
+
+/local-diff/

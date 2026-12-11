@@ -14,6 +14,14 @@ OpenMower is an open-source project that upgrades off-the-shelf robotic mowers i
 This repository contains the design files for a custom charger specifically designed for converting YardForce mowers to OpenMower. 
 
 
+## Local design diff
+
+Run `./run-kibot-diff.sh` with Docker, Git, and rsync installed. It compares
+the current working tree, including uncommitted design edits, with local `main`.
+Open `local-diff/pcb-diff.html` for the PCB and schematic preview or
+`local-diff/bom_diff.txt` for BOM changes. Each successful run refreshes
+the generated files in `local-diff/`.
+
 ## Patents, Local Laws, Liability
 
 Before building a robot based on the designs published here, please make sure that you are allowed to do so in your specific regions.
