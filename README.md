@@ -11,7 +11,9 @@ This hardware version is in beta state. Expect for things to not work at the cur
 
 OpenMower is an open-source project that upgrades off-the-shelf robotic mowers into modern, smart lawn mowing robots with RTK GPS technology. For more details, check out the [OpenMower project](https://github.com/clemensElflein/openmower).
 
-This repository contains the design files for a custom charger specifically designed for converting YardForce mowers to OpenMower. 
+This repository contains the design files for a custom charger specifically designed for converting YardForce mowers to OpenMower.
+
+Open `hw-charger.kicad_pro` in KiCad 10 to edit the schematic and PCB.
 
 
 ## Local design diff

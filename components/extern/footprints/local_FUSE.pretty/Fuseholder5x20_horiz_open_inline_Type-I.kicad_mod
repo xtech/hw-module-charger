@@ -1,7 +1,7 @@
 (footprint "Fuseholder5x20_horiz_open_inline_Type-I"
-	(version 20240108)
+	(version 20260206)
 	(generator "pcbnew")
-	(generator_version "8.0")
+	(generator_version "10.0")
 	(layer "F.Cu")
 	(descr "Fuseholder, 5x20, open, horizontal, Type-I, Inline,")
 	(tags "Fuseholder 5x20 open horizontal Type-I Inline Sicherungshalter offen ")
@@ -25,19 +25,6 @@
 		(effects
 			(font
 				(size 1 1)
-				(thickness 0.15)
-			)
-		)
-	)
-	(property "Footprint" "Fuseholder5x20_horiz_open_inline_Type-I"
-		(at 0 0 0)
-		(unlocked yes)
-		(layer "F.Fab")
-		(hide yes)
-		(uuid "8bd012de-7aaf-4569-ba6d-3f905f9deabc")
-		(effects
-			(font
-				(size 1.27 1.27)
 				(thickness 0.15)
 			)
 		)
@@ -610,6 +597,7 @@
 		)
 	)
 	(attr through_hole dnp)
+	(duplicate_pad_numbers_are_jumpers no)
 	(fp_line
 		(start -3 -3.5)
 		(end -3 3.5)
@@ -1002,6 +990,7 @@
 		(remove_unused_layers no)
 		(uuid "cbaf6e4c-2dee-46e8-a576-ee7f52e380e8")
 	)
+	(embedded_fonts no)
 	(model "${KIPRJMOD}/3d/FuseClip.stp"
 		(offset
 			(xyz 10.5 0 0)
