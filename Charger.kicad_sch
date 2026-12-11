@@ -4184,7 +4184,7 @@
 		)
 		(uuid "cbbc2fd6-c6d1-4813-ac80-41c70c1ebeb0")
 	)
-	(text "7S\nRBot = 14.0 kOhms gives 4.13V cell end voltage."
+	(text "7S\nRBot = 14.04 kOhms gives 4.12V cell end voltage.\n14.04 = 220k and 15k in parallel"
 		(exclude_from_sim no)
 		(at 347.218 234.442 0)
 		(effects
@@ -4216,17 +4216,6 @@
 			(justify left)
 		)
 		(uuid "e9248df2-c1f2-45df-9bb4-e8fa787c8a4a")
-	)
-	(text "JP5 closed: 250 kHz\nJP5 open: 200 kHz"
-		(exclude_from_sim no)
-		(at 111.76 181.61 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "fe6df185-d20a-5659-8b01-04d4ecd6d1d4")
 	)
 	(junction
 		(at 336.55 132.08)
@@ -4395,12 +4384,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "5a0a1c9f-7f73-42da-b853-20fa171f71df")
-	)
-	(junction
-		(at 135.89 198.12)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "5f847334-e038-5e1c-81de-4d6c5b2268ea")
 	)
 	(junction
 		(at 113.03 55.88)
@@ -4619,12 +4602,6 @@
 		(uuid "c20642d1-cf85-42ff-a38c-2609257d4dc9")
 	)
 	(junction
-		(at 135.89 185.42)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "c30e5873-3994-5c42-aef9-10031b992955")
-	)
-	(junction
 		(at 281.94 137.16)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -4808,16 +4785,6 @@
 	)
 	(wire
 		(pts
-			(xy 135.89 185.42) (xy 127 185.42)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "03898544-971d-5bbd-b14b-0f3d93745191")
-	)
-	(wire
-		(pts
 			(xy 92.71 118.11) (xy 99.06 118.11)
 		)
 		(stroke
@@ -4955,16 +4922,6 @@
 			(type default)
 		)
 		(uuid "10004e96-687f-4923-86fa-31996717c662")
-	)
-	(wire
-		(pts
-			(xy 135.89 185.42) (xy 144.78 185.42)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "10101eef-8f86-5419-a44f-b0fe3f95e27c")
 	)
 	(wire
 		(pts
@@ -5338,16 +5295,6 @@
 	)
 	(wire
 		(pts
-			(xy 135.89 198.12) (xy 135.89 199.39)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "3261bb76-46bf-5e13-b506-90f27649a966")
-	)
-	(wire
-		(pts
 			(xy 382.27 156.21) (xy 372.11 156.21)
 		)
 		(stroke
@@ -5485,16 +5432,6 @@
 			(type default)
 		)
 		(uuid "3a44aba8-1f54-4a01-a3d3-a801d9daacbe")
-	)
-	(wire
-		(pts
-			(xy 135.89 181.61) (xy 135.89 185.42)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "3b87ac3a-ab29-5a21-83bf-c440d5fc2989")
 	)
 	(wire
 		(pts
@@ -5765,16 +5702,6 @@
 			(type default)
 		)
 		(uuid "56a60836-489e-43a9-85ce-d35f551a33d5")
-	)
-	(wire
-		(pts
-			(xy 144.78 195.58) (xy 144.78 198.12)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "57d0001c-c606-5c16-982f-2ffb93eebcc2")
 	)
 	(wire
 		(pts
@@ -6278,16 +6205,6 @@
 	)
 	(wire
 		(pts
-			(xy 144.78 198.12) (xy 135.89 198.12)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "93441527-5988-5bdc-8822-7167ab5d2d4b")
-	)
-	(wire
-		(pts
 			(xy 302.26 190.5) (xy 302.26 196.85)
 		)
 		(stroke
@@ -6375,16 +6292,6 @@
 			(type default)
 		)
 		(uuid "9d795cfe-2b9e-4b1d-bf89-569a5df555fc")
-	)
-	(wire
-		(pts
-			(xy 127 195.58) (xy 127 198.12)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "9d925a38-be6b-59c0-b52c-b17b5beccbf3")
 	)
 	(wire
 		(pts
@@ -6595,16 +6502,6 @@
 			(type default)
 		)
 		(uuid "aec8ad57-8a9d-4813-9c65-7841aa9311ab")
-	)
-	(wire
-		(pts
-			(xy 127 198.12) (xy 135.89 198.12)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "afeedf60-0ce8-562c-a552-04fd1a7f5f69")
 	)
 	(wire
 		(pts
@@ -6948,7 +6845,7 @@
 	)
 	(wire
 		(pts
-			(xy 135.89 163.83) (xy 144.78 163.83)
+			(xy 130.81 163.83) (xy 144.78 163.83)
 		)
 		(stroke
 			(width 0)
@@ -7115,16 +7012,6 @@
 			(type default)
 		)
 		(uuid "e1b7a074-f999-4cce-8446-00280c3f4047")
-	)
-	(wire
-		(pts
-			(xy 135.89 163.83) (xy 135.89 173.99)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "e1bf3c5a-fc9d-5d99-8908-4dbffc8cdcf0")
 	)
 	(wire
 		(pts
@@ -7358,16 +7245,6 @@
 	)
 	(wire
 		(pts
-			(xy 144.78 185.42) (xy 144.78 187.96)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "f619cfdb-ad9a-5dff-945b-e422d2ef3137")
-	)
-	(wire
-		(pts
 			(xy 417.83 222.25) (xy 400.05 222.25)
 		)
 		(stroke
@@ -7465,16 +7342,6 @@
 			(type default)
 		)
 		(uuid "fd28b52d-895e-4bbd-a0e3-d7068cca5bf7")
-	)
-	(wire
-		(pts
-			(xy 127 185.42) (xy 127 187.96)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "fd94aa3b-8089-58ba-8c0e-f73b7ae8d293")
 	)
 	(wire
 		(pts
@@ -10453,96 +10320,6 @@
 			(project "hw-charger"
 				(path "/e12e8a63-1d1b-4736-9aba-a87a258b2b11/06123601-78a7-45a5-9135-d0172885f72e"
 					(reference "C77")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:R")
-		(at 144.78 191.77 180)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "0e7f41ff-c9aa-5aa2-a34f-43e5bae2c04d")
-		(property "Reference" "R97"
-			(at 151.13 190.5 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "68k"
-			(at 151.13 193.04 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
-			(at 144.78 191.77 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 144.78 191.77 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Resistor"
-			(at 144.78 191.77 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "JLC" "C23231"
-			(at 144.78 191.77 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "8ab8e50f-2104-5f30-b50f-77d8c81948b7")
-		)
-		(pin "1"
-			(uuid "40bb5464-16fe-58db-bb20-5cfe67909abe")
-		)
-		(instances
-			(project "hw-charger"
-				(path "/e12e8a63-1d1b-4736-9aba-a87a258b2b11/06123601-78a7-45a5-9135-d0172885f72e"
-					(reference "R97")
 					(unit 1)
 				)
 			)
@@ -15849,86 +15626,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Jumper:SolderJumper_2_Bridged")
-		(at 127 191.77 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim yes)
-		(in_bom no)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "20d0f0f6-c301-5759-a31c-d9f3d0d92bca")
-		(property "Reference" "JP5"
-			(at 120.65 190.5 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "Fsw"
-			(at 120.65 193.04 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Jumper:SolderJumper-2_P1.3mm_Bridged_RoundedPad1.0x1.5mm"
-			(at 127 191.77 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 127 191.77 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Solder Jumper, 2-pole, closed/bridged"
-			(at 127 191.77 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "5830e5f2-e1d4-5750-83f2-3e3ed662451f")
-		)
-		(pin "2"
-			(uuid "5b25866d-1e36-55b7-98ba-742f4b7a86cb")
-		)
-		(instances
-			(project "hw-charger"
-				(path "/e12e8a63-1d1b-4736-9aba-a87a258b2b11/06123601-78a7-45a5-9135-d0172885f72e"
-					(reference "JP5")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Device:R")
 		(at 92.71 85.09 0)
 		(unit 1)
@@ -16568,7 +16265,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
-		(dnp yes)
+		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "253d5f7b-eb69-4704-8f5a-c9ce85964829")
 		(property "Reference" "R86"
@@ -16582,7 +16279,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "DNP"
+		(property "Value" "15k 0.1%"
 			(at 368.3 217.1699 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16626,7 +16323,7 @@
 				)
 			)
 		)
-		(property "JLC" ""
+		(property "JLC" "C2692707"
 			(at 365.76 215.9 0)
 			(hide yes)
 			(show_name no)
@@ -17193,7 +16890,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 135.89 199.39 0)
+		(at 123.19 163.83 270)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -17204,7 +16901,7 @@
 		(fields_autoplaced yes)
 		(uuid "25ae34a1-780e-41b1-aea6-985983b3eaad")
 		(property "Reference" "#PWR09"
-			(at 135.89 205.74 0)
+			(at 116.84 163.83 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17215,17 +16912,18 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 135.89 203.2 0)
+			(at 119.38 163.8299 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify right)
 			)
 		)
 		(property "Footprint" ""
-			(at 135.89 199.39 0)
+			(at 123.19 163.83 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17236,7 +16934,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 135.89 199.39 0)
+			(at 123.19 163.83 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17247,7 +16945,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 135.89 199.39 0)
+			(at 123.19 163.83 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -32071,7 +31769,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 135.89 177.8 180)
+		(at 127 163.83 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -32081,7 +31779,7 @@
 		(dnp no)
 		(uuid "9e32079b-9bb1-468c-8f85-464c8aa83f51")
 		(property "Reference" "R74"
-			(at 142.24 176.53 0)
+			(at 131.826 165.1 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -32091,7 +31789,7 @@
 			)
 		)
 		(property "Value" "133k"
-			(at 142.24 179.07 0)
+			(at 127 163.83 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -32101,7 +31799,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
-			(at 135.89 177.8 0)
+			(at 127 165.608 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -32112,7 +31810,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 135.89 177.8 0)
+			(at 127 163.83 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -32123,7 +31821,7 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 135.89 177.8 0)
+			(at 127 163.83 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -32134,7 +31832,546 @@
 			)
 		)
 		(property "JLC" "C227577"
-			(at 135.89 177.8 0)
+			(at 127 163.83 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "APPLICATION" ""
+			(at 127 163.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "CASE" ""
+			(at 127 163.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "CONFIGURATION" ""
+			(at 127 163.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "CONNECTOR" ""
+			(at 127 163.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "CURRENT_RATING" ""
+			(at 127 163.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Centerline_Pitch" ""
+			(at 127 163.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Comment" ""
+			(at 127 163.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "DESIGNATOR" ""
+			(at 127 163.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "EU_RoHS_Compliance" ""
+			(at 127 163.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "FINISH" ""
+			(at 127 163.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "FOOTPRINT_PATH" ""
+			(at 127 163.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "FOOTPRINT_REFERENCE" ""
+			(at 127 163.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "GENDER" ""
+			(at 127 163.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LATEST_REVISION_DATE" ""
+			(at 127 163.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LATEST_REVISION_NOTE" ""
+			(at 127 163.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LIBRARY_PATH" ""
+			(at 127 163.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LIBRARY_REF" ""
+			(at 127 163.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MANUFACTURER_LINK" ""
+			(at 127 163.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Number_of_Positions" ""
+			(at 127 163.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ORIENTATION" ""
+			(at 127 163.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "PACKAGE" ""
+			(at 127 163.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "PART_DESCRIPTION" ""
+			(at 127 163.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "PART_REV" ""
+			(at 127 163.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "PITCH" ""
+			(at 127 163.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "POSITIONS" ""
+			(at 127 163.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "PUBLISHED" ""
+			(at 127 163.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "PUBLISHER" ""
+			(at 127 163.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Product_Type" ""
+			(at 127 163.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "RESISTANCE" ""
+			(at 127 163.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ROHS_COMPLIANT" ""
+			(at 127 163.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "SERIES" ""
+			(at 127 163.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "SIGNAL_INTEGRITY" ""
+			(at 127 163.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "SPICE_MODEL" ""
+			(at 127 163.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "TECHNOLOGY" ""
+			(at 127 163.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "TYPE" ""
+			(at 127 163.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "VOLTAGE_RATING_AC" ""
+			(at 127 163.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "VOLTAGE_RATING_DC" ""
+			(at 127 163.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Field4" ""
+			(at 127 163.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Field5" ""
+			(at 127 163.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Field6" ""
+			(at 127 163.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Field7" ""
+			(at 127 163.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part Description" ""
+			(at 127 163.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Height" ""
+			(at 127 163.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer_Name" ""
+			(at 127 163.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer_Part_Number" ""
+			(at 127 163.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mouser Part Number" ""
+			(at 127 163.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mouser Price/Stock" ""
+			(at 127 163.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "SNAPEDA_PACKAGE_ID" ""
+			(at 127 163.83 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "SNAPEDA_PN" ""
+			(at 127 163.83 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -47904,7 +48141,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "14k 0.1%"
+		(property "Value" "220kR 0.1%"
 			(at 350.52 217.1699 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -47948,7 +48185,7 @@
 				)
 			)
 		)
-		(property "JLC" "C2924128"
+		(property "JLC" "C278545"
 			(at 347.98 215.9 0)
 			(hide yes)
 			(show_name no)
