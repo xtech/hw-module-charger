@@ -1,0 +1,38 @@
+name: Post KiBot Diff
+
+on:
+  workflow_run:
+    workflows: [KiBot Diff]
+    types: [completed]
+
+permissions:
+  actions: read
+  contents: read
+  pull-requests: write
+
+jobs:
+  comment:
+    if: github.event.workflow_run.event == 'pull_request' && github.event.workflow_run.conclusion == 'success'
+    runs-on: ubuntu-latest
+    concurrency:
+      group: kibot-comment-${{ github.event.workflow_run.head_repository.id }}-${{ github.event.workflow_run.head_branch }}
+      cancel-in-progress: true
+    steps:
+      # workflow_run supplies the default branch's code. Only read data from the PR artifact.
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+
+      - uses: actions/download-artifact@v4
+        with:
+          name: kibot-diffs
+          path: ${{ runner.temp }}/kibot-diffs
+          run-id: ${{ github.event.workflow_run.id }}
+          github-token: ${{ github.token }}
+
+      - uses: actions/github-script@v7
+        env:
+          DIFF_DIR: ${{ runner.temp }}/kibot-diffs
+        with:
+          script: |
+            await require('./.github/scripts/publish-diff.cjs')({github, context, core})

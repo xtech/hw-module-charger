@@ -1,0 +1,57 @@
+name: KiBot Diff
+
+on: pull_request
+
+concurrency:
+  group: kibot-diff-${{ github.ref }}
+  cancel-in-progress: true
+
+permissions:
+  contents: read
+
+env:
+  BOARD_NAME: hw-charger
+
+jobs:
+  diff:
+    name: Diff
+    runs-on: ubuntu-latest
+    container: ghcr.io/inti-cmnb/kicad10_auto_full:latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          # GitHub's PR merge commit and its parents.
+          fetch-depth: 2
+          persist-credentials: false
+
+      - name: Compare the target revision with the proposed merge
+        env:
+          BASE_SHA: ${{ github.event.pull_request.base.sha }}
+        run: bash .github/scripts/kibot-diff.sh
+
+      - name: Build the browser preview
+        run: python3 .github/scripts/render-diff.py > pcb-diff.html
+
+      - name: Upload the browser preview
+        id: preview
+        uses: actions/upload-artifact@v7
+        with:
+          path: pcb-diff.html
+          archive: false
+          if-no-files-found: error
+
+      - uses: actions/upload-artifact@v4
+        id: upload
+        with:
+          name: kibot-diffs
+          path: diff/
+          if-no-files-found: error
+
+      - name: Link to the visual diff
+        env:
+          PREVIEW_URL: ${{ steps.preview.outputs.artifact-url }}
+          DIFF_URL: ${{ steps.upload.outputs.artifact-url }}
+        run: |
+          echo "[View PCB and schematic diff]($PREVIEW_URL)" >> "$GITHUB_STEP_SUMMARY"
+          echo "" >> "$GITHUB_STEP_SUMMARY"
+          echo "[Download all diff files (ZIP)]($DIFF_URL)" >> "$GITHUB_STEP_SUMMARY"

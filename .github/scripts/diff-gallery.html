@@ -1,0 +1,222 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PCB and schematic diff</title>
+<style>
+* { box-sizing: border-box; }
+:root { color-scheme: light; font-family: Inter, system-ui, sans-serif; color: #172e2b; background: #edf2ef; }
+body { margin: 0; height: 100vh; height: 100dvh; display: flex; flex-direction: column; }
+h1, h2 { margin: 0; }
+.masthead, article header, aside h2, .zoom { display: flex; align-items: center; justify-content: space-between; gap: .75rem; }
+.masthead { padding: .9rem clamp(1rem, 3vw, 2.5rem); background: #173a35; color: #fff; }
+h1 { font-size: 1.3rem; font-weight: 650; letter-spacing: -.025em; }
+.legend { display: flex; gap: 1rem; font-size: .78rem; }
+.legend span { display: inline-flex; align-items: center; gap: .38rem; }
+.legend span::before { content: ''; width: .62rem; height: .62rem; border-radius: 2px; background: #71ea86; }
+.legend .removed::before { background: #ff8283; }
+.toolbar { padding: .6rem clamp(1rem, 3vw, 2.5rem); background: white; border-bottom: 1px solid #cfdad5; }
+.modes { position: relative; display: inline-flex; gap: .2rem; background: #eef2f0; border-radius: .55rem; padding: .2rem; }
+input[type=radio] { position: absolute; width: 1px; height: 1px; clip-path: inset(50%); overflow: hidden; }
+label, button { cursor: pointer; }
+.modes label { padding: .48rem .85rem; border-radius: .4rem; font-size: .86rem; font-weight: 600; }
+.modes input:checked + label { background: #21564b; color: #fff; }
+.modes input:focus-visible + label, .item:has(:focus-visible), button:focus-visible, .drawing:focus-visible { outline: 3px solid #397fe0; outline-offset: -3px; }
+main { display: grid; flex: 1; min-height: 0; grid-template-columns: clamp(15rem, 24vw, 20rem) minmax(0, 1fr); }
+aside { min-width: 0; min-height: 0; background: #fff; border-right: 1px solid #cfdad5; }
+aside section:not([hidden]) { display: flex; height: 100%; flex-direction: column; }
+aside h2 { padding: 1rem; font-size: .95rem; }
+small, output { font: .78rem ui-monospace, monospace; color: #586d67; }
+.items { overflow: auto; padding: 0 .55rem .65rem; scrollbar-width: thin; }
+.item { position: relative; display: grid; grid-template-columns: 2.8rem minmax(0, 1fr) auto; gap: .6rem; align-items: center;
+        padding: .45rem .55rem; min-height: 3.35rem; border: 1px solid transparent; border-radius: .45rem; font-size: .85rem; overflow-wrap: anywhere; }
+.item:hover, button:hover { background: #f3f6f4; }
+.item:has(:checked) { background: #e2f1e9; border-color: #9abfae; box-shadow: inset 3px 0 #27775b; }
+.thumb { width: 2.8rem; height: 2.15rem; object-fit: contain; padding: 2px; background: #fff; border: 1px solid #ced8d2; border-radius: .22rem; }
+article { position: relative; display: grid; grid-template-rows: auto minmax(0, 1fr); min-width: 0; min-height: 0; }
+article header { padding: .6rem clamp(.8rem, 2vw, 1.6rem); border-bottom: 1px solid #cfdad5; background: #f8faf8; }
+article h2 { font-size: 1rem; min-width: 0; overflow-wrap: anywhere; }
+.zoom { gap: .3rem; }
+.zoom output { min-width: 4.2em; text-align: center; }
+button { font: 600 .9rem system-ui; padding: .25rem .55rem; min-width: 2rem; color: inherit; background: #fff; border: 1px solid #bacac2; border-radius: .35rem; }
+button:disabled { opacity: .5; cursor: default; }
+.drawing { display: block; width: 100%; height: 100%; min-height: 0; background: white; touch-action: none; user-select: none; cursor: grab; }
+.drawing.dragging { cursor: grabbing; }
+#status { position: absolute; top: 50%; width: 100%; text-align: center; pointer-events: none; }
+@media (max-width: 680px) {
+  .masthead, .toolbar { padding: .65rem .75rem; }
+  h1 { font-size: 1.05rem; } .legend { gap: .5rem; font-size: .72rem; }
+  .modes label { padding: .45rem .5rem; font-size: .8rem; }
+  main { grid-template-columns: minmax(0, 1fr); grid-template-rows: auto minmax(0, 1fr); }
+  aside { border: 0; border-bottom: 1px solid #cfdad5; }
+  aside h2 { display: none; } .items { display: flex; padding: .4rem; gap: .25rem; }
+  .item { flex: 0 0 10.5rem; min-height: 2.7rem; }
+}
+</style>
+</head>
+<body>
+<header class="masthead"><h1>PCB and schematic diff</h1>
+<div class="legend" aria-label="Change colors"><span>Added</span><span class="removed">Removed</span></div></header>
+<header class="toolbar">
+<!-- GALLERIES -->
+<article>
+  <header><h2 id="page-title"></h2><div class="zoom" role="group" aria-label="Zoom controls">
+    <button id="out" aria-label="Zoom out">−</button><output id="scale" aria-label="Zoom level">100%</output>
+    <button id="in" aria-label="Zoom in">+</button><button id="fit" title="Fit drawing (0)">Fit</button>
+  </div></header>
+  <svg class="drawing" xmlns="http://www.w3.org/2000/svg" tabindex="0" role="img"
+       aria-labelledby="page-title" aria-describedby="navigation"><desc id="navigation">Drag to pan. Scroll or pinch to zoom. Use arrow keys to pan, plus and minus to zoom, or zero to fit.</desc>
+    <image id="plot" preserveAspectRatio="none"/>
+  </svg>
+  <p id="status" role="status"></p>
+</article></main>
+<!-- PLOTS -->
+<script>
+'use strict';
+const drawing = document.querySelector('.drawing');
+const plot = document.querySelector('#plot');
+const scale = document.querySelector('#scale');
+const statusText = document.querySelector('#status');
+const buttons = document.querySelectorAll('.zoom button');
+const pointers = new Map();
+const urls = new WeakMap();
+let current, bounds, center, zoom = 1;
+
+function plotURL(selected) {
+  if (!urls.has(selected)) {
+    const load = async () => {
+      const encoded = document.getElementById(selected.dataset.plot).textContent;
+      const bytes = Uint8Array.from(atob(encoded), c => c.charCodeAt(0));
+      const stream = new Blob([bytes]).stream().pipeThrough(new DecompressionStream('gzip'));
+      const svg = new Blob([await new Response(stream).arrayBuffer()], {type: 'image/svg+xml'});
+      return URL.createObjectURL(svg);
+    };
+    urls.set(selected, load());
+  }
+  return urls.get(selected);
+}
+
+function unitsPerPixel() {
+  return Math.max(bounds.w / drawing.clientWidth, bounds.h / drawing.clientHeight) / zoom;
+}
+function redraw() {
+  if (!bounds || !drawing.clientWidth || !drawing.clientHeight) return;
+  const unit = unitsPerPixel();
+  const w = drawing.clientWidth * unit, h = drawing.clientHeight * unit;
+  drawing.setAttribute('viewBox', [center.x-w/2, center.y-h/2, w, h].join(' '));
+  scale.textContent = Math.round(zoom * 100) + '%';
+}
+function fit() {
+  if (!bounds) return;
+  zoom = 1;
+  center = {x: bounds.x + bounds.w/2, y: bounds.y + bounds.h/2};
+  redraw();
+}
+function navigate(from, to, factor = 1) {
+  if (!bounds) return;
+  const oldUnit = unitsPerPixel();
+  zoom = Math.min(256, Math.max(0.25, zoom * factor));
+  const unit = unitsPerPixel(), rect = drawing.getBoundingClientRect();
+  const midX = rect.left + rect.width/2, midY = rect.top + rect.height/2;
+  center.x += (from.x-midX)*oldUnit - (to.x-midX)*unit;
+  center.y += (from.y-midY)*oldUnit - (to.y-midY)*unit;
+  redraw();
+}
+function zoomCenter(factor) {
+  const box = drawing.getBoundingClientRect();
+  const point = {x: box.left + box.width/2, y: box.top + box.height/2};
+  navigate(point, point, factor);
+}
+async function selectPage() {
+  const mode = document.querySelector('[name=mode]:checked').value;
+  document.querySelectorAll('aside section').forEach(s => { s.hidden = s.id !== mode; });
+  const selected = document.querySelector('#' + mode + ' input:checked');
+  const previous = current;
+  const boardUnit = bounds && zoom !== 1 && previous && !previous.closest('#sch') && mode !== 'sch'
+    ? unitsPerPixel() : null;
+  current = selected;
+  pointers.clear();
+  drawing.classList.remove('dragging');
+  plot.removeAttribute('href');
+  buttons.forEach(b => { b.disabled = !selected; });
+  if (!selected) {
+    bounds = null;
+    document.querySelector('#page-title').textContent = document.querySelector('label[for=mode-' + mode + ']').textContent;
+    scale.textContent = '—';
+    statusText.textContent = 'No changes';
+    return;
+  }
+  const item = selected.closest('.item');
+  const [x,y,w,h] = selected.dataset.box.split(' ').map(Number);
+  bounds = {x,y,w,h};
+  for (const [key,value] of Object.entries({x,y,width:w,height:h})) plot.setAttribute(key,value);
+  document.querySelector('#page-title').textContent = item.querySelector('span').textContent;
+  // Preserve the inspected board location across PCB layers and fill modes.
+  if (boardUnit) {
+    zoom = Math.min(256, Math.max(0.25, Math.max(w / drawing.clientWidth, h / drawing.clientHeight) / boardUnit));
+    redraw();
+  } else fit();
+  statusText.textContent = 'Loading vector plot…';
+  try {
+    const url = await plotURL(selected);
+    if (current !== selected) return;
+    plot.setAttribute('href', url);
+    statusText.textContent = '';
+  } catch {
+    if (current === selected) statusText.textContent = 'Unable to open the embedded vector plot.';
+  }
+}
+document.addEventListener('change', event => { if (event.target.type === 'radio') selectPage(); });
+document.querySelector('#in').onclick = () => zoomCenter(1.5);
+document.querySelector('#out').onclick = () => zoomCenter(1/1.5);
+document.querySelector('#fit').onclick = fit;
+drawing.addEventListener('wheel', event => {
+  event.preventDefault();
+  const delta = event.deltaY * (event.deltaMode === 1 ? 16 : event.deltaMode === 2 ? drawing.clientHeight : 1);
+  const point = {x:event.clientX, y:event.clientY};
+  navigate(point, point, Math.exp(-Math.max(-500, Math.min(500, delta)) * 0.002));
+}, {passive:false});
+
+function gesture() {
+  const [a,b] = pointers.values();
+  return b ? {x:(a.x+b.x)/2, y:(a.y+b.y)/2, distance:Math.hypot(a.x-b.x,a.y-b.y)} : a;
+}
+drawing.addEventListener('pointerdown', event => {
+  if (event.button !== 0 || !bounds || pointers.size >= 2) return;
+  drawing.focus({preventScroll:true});
+  drawing.setPointerCapture(event.pointerId);
+  pointers.set(event.pointerId,{x:event.clientX,y:event.clientY});
+  drawing.classList.add('dragging');
+});
+drawing.addEventListener('pointermove', event => {
+  if (!pointers.has(event.pointerId)) return;
+  const before = gesture();
+  pointers.set(event.pointerId,{x:event.clientX,y:event.clientY});
+  const after = gesture();
+  navigate(before, after, before.distance && after.distance ? after.distance / before.distance : 1);
+});
+drawing.addEventListener('lostpointercapture', event => {
+  pointers.delete(event.pointerId);
+  if (!pointers.size) drawing.classList.remove('dragging');
+});
+drawing.addEventListener('keydown', event => {
+  if (!bounds) return;
+  const step = 60 * unitsPerPixel();
+  switch (event.key) {
+    case '+': case '=': zoomCenter(1.5); break;
+    case '-': zoomCenter(1/1.5); break;
+    case '0': case 'Home': fit(); break;
+    case 'ArrowLeft': center.x -= step; break;
+    case 'ArrowRight': center.x += step; break;
+    case 'ArrowUp': center.y -= step; break;
+    case 'ArrowDown': center.y += step; break;
+    default: return;
+  }
+  event.preventDefault();
+  redraw();
+});
+new ResizeObserver(redraw).observe(drawing);
+selectPage();
+</script>
+</body></html>
