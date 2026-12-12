@@ -9,14 +9,10 @@ concurrency:
 permissions:
   contents: read
 
-env:
-  BOARD_NAME: hw-charger
-
 jobs:
   diff:
     name: Diff
     runs-on: ubuntu-latest
-    container: ghcr.io/inti-cmnb/kicad10_auto_full:latest
     steps:
       - uses: actions/checkout@v4
         with:
@@ -25,33 +21,8 @@ jobs:
           persist-credentials: false
 
       - name: Compare the target revision with the proposed merge
-        env:
-          BASE_SHA: ${{ github.event.pull_request.base.sha }}
-        run: bash .github/scripts/kibot-diff.sh
-
-      - name: Build the browser preview
-        run: python3 .github/scripts/render-diff.py > pcb-diff.html
-
-      - name: Upload the browser preview
-        id: preview
-        uses: actions/upload-artifact@v7
+        uses: xtech/kicad-diff-action@5dd6f02dacebcc16a2ae77be12b168d2cec3cba8
         with:
-          path: pcb-diff.html
-          archive: false
-          if-no-files-found: error
-
-      - uses: actions/upload-artifact@v4
-        id: upload
-        with:
-          name: kibot-diffs
-          path: diff/
-          if-no-files-found: error
-
-      - name: Link to the visual diff
-        env:
-          PREVIEW_URL: ${{ steps.preview.outputs.artifact-url }}
-          DIFF_URL: ${{ steps.upload.outputs.artifact-url }}
-        run: |
-          echo "[View PCB and schematic diff]($PREVIEW_URL)" >> "$GITHUB_STEP_SUMMARY"
-          echo "" >> "$GITHUB_STEP_SUMMARY"
-          echo "[Download all diff files (ZIP)]($DIFF_URL)" >> "$GITHUB_STEP_SUMMARY"
+          board: hw-charger
+          bom-config: .kibot.yaml
+          bom-file: release/hw-charger_bom_jlc.csv
