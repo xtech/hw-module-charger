@@ -37,6 +37,8 @@ jobs:
           board: "${{ env.BOARD_NAME }}.kicad_pcb"
           schema: "${{ env.BOARD_NAME }}.kicad_sch"
           verbose: 1
+      - name: Check assembly, selectors and charge control
+        run: scripts/check-release.sh
       - uses: actions/upload-artifact@v4
         with:
           name: "${{ env.BOARD_NAME }}-${{ github.sha }}"
@@ -57,6 +59,8 @@ jobs:
           board: "${{ env.BOARD_NAME }}.kicad_pcb"
           schema: "${{ env.BOARD_NAME }}.kicad_sch"
 
+      - name: Check assembly, selectors and charge control
+        run: scripts/check-release.sh
       - name: 'Fix permissions on release/'
         run: sudo chmod 0777 release
       # Zip the release directory and include the tag (version) in the filename

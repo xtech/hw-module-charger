@@ -6,6 +6,19 @@ filters:
     extend: false
     invert_bottom: true
     negative_bottom: false
+    # KiBot rotates these offsets *after* applying the JLC angle correction.
+    # For local KiCad body centre (x,y) use (-x,y) at 0°, (y,x) at +90°,
+    # (x,-y) at +180°. See ASSEMBLY.md for asymmetric housings.
+    offsets:
+      - ['^CP_Radial_D10[.]0mm_P5[.]00mm$', '-2.5,0']
+      - ['^PinHeader_1x03_P2[.]54mm_Vertical$', '0,2.54']
+      - ['^PinHeader_2x04_P2[.]54mm_Vertical$', '3.81,1.27']
+      - ['^PinHeader_2x05_P2[.]54mm_Vertical$', '5.08,1.27']
+      - ['^AMASS_XT30U-[FM]_1x02_P5[.]0mm_Vertical_mod$', '-2.5,0']
+      - ['^JST_XH_B2B-XH-A_1x02_P2[.]50mm_Vertical$', '1.25,-0.5']
+      - ['^JST_XH_B5B-XH-A_1x05_P2[.]50mm_Vertical$', '5,-0.525']
+      - ['^TerminalBlock_Phoenix_MKDS-1,5-2-5[.]08_1x02_P5[.]08mm_Horizontal$', '-2.54,-0.05']
+      - ['^TerminalBlock_Phoenix_MKDS-1,5-3-5[.]08_1x03_P5[.]08mm_Horizontal$', '-5.08,-0.05']
     rotations:
       # Overwrite default, it's different for the selected one.
       - ["CP_Elec_6.3x7.7", 0.0]

@@ -16,6 +16,18 @@ preflight:
 
 
 filters:
+  # The xtech:Dummy symbols represent items fitted by hand after PCB assembly.
+  - name: manual_kit
+    type: generic
+    include_only: &manual_parts
+      - column: Part
+        regex: '^Dummy$'
+
+  - name: purchased
+    type: generic
+    exclude_not_in_bom: true
+    exclude_kicad_dnp: true
+
   - name: anything_in_Config
     type: 'generic'
     comment: 'Remove components with something in config'
@@ -28,6 +40,8 @@ variants:
     comment: 'A variant of the PCB with the components rotated like JLC likes it. See .kibot/jlcpcb_rotation_filter.yaml for rotations'
     type: kibom
     variant: rotated
+    # TP1 and TP3 are headers. Use explicit KiCad exclusions instead of ^TP.
+    exclude_filter: purchased
     pre_transform: apply_jlc_rotation
 
 outputs:
@@ -66,6 +80,9 @@ outputs:
       number: 1
       output: '%f_%i_jlc.%x'
       conf:
+        # Override KiBoM's default ^TP exclusion as well.
+        exclude_any: *manual_parts
+        merge_blank_fields: false
         ref_separator: ','
         group_fields: ['Part', 'Part Lib', 'Value', 'Footprint', 'Footprint Lib', 'JLC']
         hide_pcb_info: true
@@ -77,6 +94,40 @@ outputs:
           - Footprint
           - field: JLC
             name: 'LCSC Part #'
+
+  - name: manual_bom
+    comment: 'Additional parts to purchase and fit by hand per board'
+    type: bom
+    dir: release
+    options:
+      format: CSV
+      output: '%f_bom_manual.%x'
+      exclude_filter: manual_kit
+      ref_separator: ','
+      group_fields: ['Value', 'JLC']
+      csv:
+        hide_pcb_info: true
+        hide_stats_info: true
+      columns:
+        - field: References
+          name: Designator
+        - field: Quantity Per PCB
+          name: Quantity
+        - Value
+        - field: JLC
+          name: 'LCSC Part #'
+
+  - name: assembly_notes
+    comment: 'Manual kit placement and inspection instructions'
+    type: copy_files
+    dir: release
+    options:
+      files:
+        - source: ASSEMBLY.md
+        - source: OPERATING_LIMITS.md
+        - source: HOST_CONTROL.md
+        - source: examples/bq25756.py
+        - source: examples/test_bq25756.py
 
   - name: JLCPCB_gerbers
     comment: Gerbers compatible with JLCPCB
@@ -126,8 +177,8 @@ outputs:
     type: 'ibom'
     dir: 'release'
     options:
-      dnf_filter: [anything_in_Config, _mechanical]
-      extra_fields: Stock_PN
+      exclude_filter: purchased
+      extra_fields: JLC
       highlight_pin1: true
 
   - name: 'pdf_sch_print'

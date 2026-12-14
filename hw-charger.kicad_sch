@@ -9,7 +9,7 @@
 		(date "2026-04-03")
 		(rev "v0.1.0")
 		(company "x-tech")
-		(comment 1 "https://github.com/xtech/hw-charger")
+		(comment 1 "https://github.com/xtech/hw-module-charger")
 		(comment 2 "License CC BY 4.0")
 	)
 	(lib_symbols
@@ -2371,7 +2371,7 @@
 			(exclude_from_sim no)
 			(in_bom yes)
 			(on_board yes)
-			(in_pos_files yes)
+			(in_pos_files no)
 			(duplicate_pin_numbers_are_jumpers no)
 			(property "Reference" "U"
 				(at 0 0 0)
@@ -2503,12 +2503,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "1d41fe16-d067-4db8-bf45-da6bb81aaebf")
-	)
-	(junction
-		(at 106.68 38.1)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "1f2e8e8c-4192-4128-bab5-3efba3afc69b")
 	)
 	(junction
 		(at 105.41 101.6)
@@ -2687,16 +2681,6 @@
 			(type default)
 		)
 		(uuid "0984f273-0fa6-4bcb-8613-c41ec6535978")
-	)
-	(wire
-		(pts
-			(xy 106.68 36.83) (xy 106.68 38.1)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "0badfa9f-8027-4f7b-95e7-cd0c3bf0816c")
 	)
 	(wire
 		(pts
@@ -3190,7 +3174,7 @@
 	)
 	(wire
 		(pts
-			(xy 96.52 38.1) (xy 106.68 38.1)
+			(xy 96.52 38.1) (xy 111.76 38.1)
 		)
 		(stroke
 			(width 0)
@@ -3337,16 +3321,6 @@
 			(type default)
 		)
 		(uuid "b1cd2169-f46d-4294-af3d-fd1203fd37fd")
-	)
-	(wire
-		(pts
-			(xy 106.68 38.1) (xy 111.76 38.1)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "b46822d1-0419-4117-8c9b-28ba238b21d3")
 	)
 	(wire
 		(pts
@@ -4618,7 +4592,7 @@
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "08d3a76f-6a43-44a3-9b94-0c38ea74adf2")
@@ -5414,7 +5388,7 @@
 		(exclude_from_sim no)
 		(in_bom no)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(uuid "10663d84-b43c-4a2b-86d1-131dee6ba4fc")
 		(property "Reference" "H3"
@@ -6052,7 +6026,7 @@
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "18d04e1b-8007-410d-8594-aec98bce67c2")
@@ -6899,9 +6873,9 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(uuid "1c3e2a08-02f6-411b-a14e-8aaebd9734ba")
 		(property "Reference" "F1"
@@ -6946,7 +6920,7 @@
 				)
 			)
 		)
-		(property "Description" "20mm 5.2mm Clip Cylindrical 插件,P=4.8mm Fuseholders ROHS"
+		(property "Description" "Fuse pads only. Fit U14, U16 and U75 by hand."
 			(at 92.71 146.05 0)
 			(hide yes)
 			(show_name no)
@@ -6968,7 +6942,7 @@
 				)
 			)
 		)
-		(property "Part Number" "https://aliexpress.com/item/4000318714025.html"
+		(property "Part Number" ""
 			(at 92.71 146.05 0)
 			(hide yes)
 			(show_name no)
@@ -6979,7 +6953,7 @@
 				)
 			)
 		)
-		(property "Stock_PN" "FH-FC-202-24"
+		(property "Stock_PN" ""
 			(at 92.71 146.05 0)
 			(hide yes)
 			(show_name no)
@@ -7529,7 +7503,7 @@
 				)
 			)
 		)
-		(property "JLC" "C3130"
+		(property "JLC" ""
 			(at 92.71 146.05 90)
 			(hide yes)
 			(show_name no)
@@ -8373,7 +8347,7 @@
 		(exclude_from_sim no)
 		(in_bom no)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(uuid "2359b6cf-a6fe-45f6-8d18-f67a86e41567")
 		(property "Reference" "H4"
@@ -9313,7 +9287,7 @@
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "28f2365f-c200-491c-9757-12b3dc915774")
@@ -9328,7 +9302,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "Fuse Holder"
+		(property "Value" "Fuse Clip"
 			(at 392.43 194.31 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9383,7 +9357,7 @@
 				)
 			)
 		)
-		(property "FT Rotation Offset" "90"
+		(property "FT Rotation Offset" ""
 			(at 373.38 196.85 0)
 			(hide yes)
 			(show_name no)
@@ -10610,7 +10584,7 @@
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "3dd6c1e5-9a9f-42a2-b688-d29d29cfef84")
@@ -10625,7 +10599,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "Fuse Holder"
+		(property "Value" "Fuse Clip"
 			(at 392.43 185.42 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10680,7 +10654,7 @@
 				)
 			)
 		)
-		(property "FT Rotation Offset" "90"
+		(property "FT Rotation Offset" ""
 			(at 373.38 187.96 0)
 			(hide yes)
 			(show_name no)
@@ -13722,9 +13696,9 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "82612228-fb40-4f3f-870b-34b0ec650466")
@@ -13770,7 +13744,7 @@
 				)
 			)
 		)
-		(property "Description" "20mm 5.2mm Clip Cylindrical 插件,P=4.8mm Fuseholders ROHS"
+		(property "Description" "Fuse pads only. Fit U15, U17 and U74 by hand."
 			(at 85.09 92.71 0)
 			(hide yes)
 			(show_name no)
@@ -13792,7 +13766,7 @@
 				)
 			)
 		)
-		(property "Part Number" "https://aliexpress.com/item/4000318714025.html"
+		(property "Part Number" ""
 			(at 85.09 92.71 0)
 			(hide yes)
 			(show_name no)
@@ -13803,7 +13777,7 @@
 				)
 			)
 		)
-		(property "Stock_PN" "FH-FC-202-24"
+		(property "Stock_PN" ""
 			(at 85.09 92.71 0)
 			(hide yes)
 			(show_name no)
@@ -14353,7 +14327,7 @@
 				)
 			)
 		)
-		(property "JLC" "C3130"
+		(property "JLC" ""
 			(at 85.09 92.71 90)
 			(hide yes)
 			(show_name no)
@@ -14676,84 +14650,6 @@
 			(project "hw-charger"
 				(path "/e12e8a63-1d1b-4736-9aba-a87a258b2b11"
 					(reference "#PWR0166")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:PWR_FLAG")
-		(at 106.68 36.83 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "902fee27-c8e7-4668-9c88-99c4b572a3f2")
-		(property "Reference" "#FLG02"
-			(at 106.68 34.925 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "PWR_FLAG"
-			(at 106.68 31.75 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 106.68 36.83 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 106.68 36.83 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Special symbol for telling ERC where power comes from"
-			(at 106.68 36.83 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "66306cba-6a1a-4450-8be2-bbe89ac743b3")
-		)
-		(instances
-			(project "hw-charger"
-				(path "/e12e8a63-1d1b-4736-9aba-a87a258b2b11"
-					(reference "#FLG02")
 					(unit 1)
 				)
 			)
@@ -15213,7 +15109,7 @@
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "9fd45e70-e015-4506-bb1a-68b7739af36f")
@@ -15228,7 +15124,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "Fuse Holder"
+		(property "Value" "Fuse Clip"
 			(at 356.87 194.31 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15283,7 +15179,7 @@
 				)
 			)
 		)
-		(property "FT Rotation Offset" "-90"
+		(property "FT Rotation Offset" ""
 			(at 337.82 196.85 0)
 			(hide yes)
 			(show_name no)
@@ -15875,7 +15771,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/3d29bdcdc3c46ec127d6db22edd72e83.pdf?productCode=C22452"
 			(at 101.6 142.24 0)
 			(hide yes)
 			(show_name no)
@@ -15897,7 +15793,7 @@
 				)
 			)
 		)
-		(property "Digikey" "3757-SB54AFC_R1_00001CT-ND"
+		(property "Digikey" ""
 			(at 101.6 142.24 0)
 			(hide yes)
 			(show_name no)
@@ -15908,7 +15804,7 @@
 				)
 			)
 		)
-		(property "Part Number" "SB54AFC_R1_00001"
+		(property "Part Number" "SS54"
 			(at 101.6 142.24 0)
 			(hide yes)
 			(show_name no)
@@ -16414,7 +16310,7 @@
 				)
 			)
 		)
-		(property "Manufacturer_Name" ""
+		(property "Manufacturer_Name" "MDD"
 			(at 101.6 142.24 0)
 			(hide yes)
 			(show_name no)
@@ -16503,7 +16399,7 @@
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "a30fb4ae-eba0-46da-88b2-71b00beb2ebb")
@@ -17600,7 +17496,7 @@
 		(exclude_from_sim yes)
 		(in_bom no)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "c41731cb-9421-4201-9998-70b2715ef957")
@@ -18106,6 +18002,17 @@
 				)
 			)
 		)
+		(property "JLC" "C92717"
+			(at 66.04 63.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "4b125127-1445-4397-8d63-5a654d293975")
 		)
@@ -18132,7 +18039,7 @@
 		(exclude_from_sim no)
 		(in_bom no)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(uuid "c99de371-32a9-4b21-bf74-1a670b9a4af9")
 		(property "Reference" "H2"
@@ -18770,7 +18677,7 @@
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "cd5abead-9c42-469e-92c3-ff5ab06c92e8")
@@ -19620,7 +19527,7 @@
 		(exclude_from_sim no)
 		(in_bom no)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(uuid "da1d4548-d57d-48b4-a545-4f01f78039e7")
 		(property "Reference" "H1"
@@ -20492,7 +20399,7 @@
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "ef02853d-6ce4-40b2-ad96-6588d227d486")
@@ -21118,7 +21025,7 @@
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "faf34055-2462-46f2-824a-8f25abdb403b")
@@ -21133,7 +21040,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "Fuse Holder"
+		(property "Value" "Fuse Clip"
 			(at 356.87 185.42 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21188,7 +21095,7 @@
 				)
 			)
 		)
-		(property "FT Rotation Offset" "-90"
+		(property "FT Rotation Offset" ""
 			(at 337.82 187.96 0)
 			(hide yes)
 			(show_name no)
@@ -21744,7 +21651,7 @@
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "fefe2edb-e30f-4720-924f-f0d7562a70fd")
@@ -22453,7 +22360,7 @@
 		(instances
 			(project "hw-charger"
 				(path "/e12e8a63-1d1b-4736-9aba-a87a258b2b11"
-					(page "4")
+					(page "2")
 				)
 			)
 		)

@@ -3,13 +3,13 @@
 	(generator "eeschema")
 	(generator_version "10.0")
 	(uuid "28dc289b-2dcc-4bf5-8f4d-b88a79252516")
-	(paper "A3")
+	(paper "User" 520 297)
 	(title_block
 		(title "Charger")
 		(date "2026-04-03")
 		(rev "v0.1.0")
 		(company "x-tech")
-		(comment 1 "https://github.com/xtech/hw-charger")
+		(comment 1 "https://github.com/xtech/hw-module-charger")
 		(comment 2 "License CC BY 4.0")
 	)
 	(lib_symbols
@@ -1214,7 +1214,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "Device:D_Schottky"
+		(symbol "Device:D"
 			(pin_numbers
 				(hide yes)
 			)
@@ -1237,7 +1237,7 @@
 					)
 				)
 			)
-			(property "Value" "D_Schottky"
+			(property "Value" "D"
 				(at 0 -2.54 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1269,7 +1269,7 @@
 					)
 				)
 			)
-			(property "Description" "Schottky diode"
+			(property "Description" "Diode"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1280,7 +1280,29 @@
 					)
 				)
 			)
-			(property "ki_keywords" "diode Schottky"
+			(property "Sim.Device" "D"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Sim.Pins" "1=K 2=A"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "diode"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1302,10 +1324,10 @@
 					)
 				)
 			)
-			(symbol "D_Schottky_0_1"
+			(symbol "D_0_1"
 				(polyline
 					(pts
-						(xy -1.905 0.635) (xy -1.905 1.27) (xy -1.27 1.27) (xy -1.27 -1.27) (xy -0.635 -1.27) (xy -0.635 -0.635)
+						(xy -1.27 1.27) (xy -1.27 -1.27)
 					)
 					(stroke
 						(width 0.254)
@@ -1340,7 +1362,173 @@
 					)
 				)
 			)
-			(symbol "D_Schottky_1_1"
+			(symbol "D_1_1"
+				(pin passive line
+					(at -3.81 0 0)
+					(length 2.54)
+					(name "K"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 3.81 0 180)
+					(length 2.54)
+					(name "A"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "Device:D_Zener"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 1.016)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "D"
+				(at 0 2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "D_Zener"
+				(at 0 -2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Zener diode"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "diode"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "TO-???* *_Diode_* *SingleDiode* D_*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "D_Zener_0_1"
+				(polyline
+					(pts
+						(xy -1.27 -1.27) (xy -1.27 1.27) (xy -0.762 1.27)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.27 0) (xy -1.27 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.27 -1.27) (xy 1.27 1.27) (xy -1.27 0) (xy 1.27 -1.27)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "D_Zener_1_1"
 				(pin passive line
 					(at -3.81 0 0)
 					(length 2.54)
@@ -4152,7 +4340,18 @@
 			(embedded_fonts no)
 		)
 	)
-	(text "6S\nRBot = 16.2 kOhms gives 4.15V cell end voltage."
+	(text "J2   Select exactly one pair with all power disconnected.\nNominal pack and average cell voltages at reset use 1.536 V FB and 33 ohms FBG.\nVerify CV and individual cell protection before connecting a pack."
+		(exclude_from_sim no)
+		(at 349.25 182.88 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "1fa447c0-6afb-422e-9dc1-498f03d72308")
+	)
+	(text "6S   J2 3-4\n24.669 V pack / 4.112 V avg."
 		(exclude_from_sim no)
 		(at 291.338 233.172 0)
 		(effects
@@ -4173,9 +4372,9 @@
 		)
 		(uuid "cace6e0d-be9e-4cb7-875a-edfd80343624")
 	)
-	(text "Custom"
+	(text "Custom   JP3 open\nLeave R95 and R96 unpopulated."
 		(exclude_from_sim no)
-		(at 451.358 234.442 0)
+		(at 451.358 233.172 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -4184,9 +4383,9 @@
 		)
 		(uuid "cbbc2fd6-c6d1-4813-ac80-41c70c1ebeb0")
 	)
-	(text "7S\nRBot = 14.04 kOhms gives 4.12V cell end voltage.\n14.04 = 220k and 15k in parallel"
+	(text "7S   J2 5-6\n28.708 V pack / 4.101 V avg."
 		(exclude_from_sim no)
-		(at 347.218 234.442 0)
+		(at 347.218 233.172 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -4195,7 +4394,7 @@
 		)
 		(uuid "d6903d70-0af1-4867-bab0-8a331ccf096a")
 	)
-	(text "5S\nRBot = 20.0 kOhms gives 4.14V cell end voltage."
+	(text "5S   J2 1-2\n20.628 V pack / 4.126 V avg."
 		(exclude_from_sim no)
 		(at 239.268 233.172 0)
 		(effects
@@ -4206,9 +4405,9 @@
 		)
 		(uuid "e87a2c1d-c3c6-4cd5-a7e7-2d3b0a0d9863")
 	)
-	(text "8S\nRBot = 12.1 kOhms gives 4.15V cell end voltage.\n"
+	(text "8S   J2 7-8\n33.059 V pack / 4.132 V avg."
 		(exclude_from_sim no)
-		(at 399.288 234.442 0)
+		(at 399.288 233.172 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -9378,7 +9577,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://atta.szlcsc.com/upload/public/pdf/source/20250915/57CC6EABD43D6A061D91266796DFCD7A.pdf"
 			(at 96.52 215.9 0)
 			(hide yes)
 			(show_name no)
@@ -9477,7 +9676,7 @@
 				)
 			)
 		)
-		(property "Manufacturer_Name" ""
+		(property "Manufacturer_Name" "XKB Connection"
 			(at 96.52 215.9 0)
 			(hide yes)
 			(show_name no)
@@ -9488,7 +9687,7 @@
 				)
 			)
 		)
-		(property "Manufacturer_Part_Number" ""
+		(property "Manufacturer_Part_Number" "X6521WV-2x05H-C60D30"
 			(at 96.52 215.9 0)
 			(hide yes)
 			(show_name no)
@@ -12946,7 +13145,7 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom no)
+		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
@@ -12961,7 +13160,7 @@
 				)
 			)
 		)
-		(property "Value" "TS Select"
+		(property "Value" "CE Select"
 			(at 94.234 176.022 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13571,31 +13770,28 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "14c5648b-f297-4af8-8e9e-060b50f5f129")
 		(property "Reference" "D6"
-			(at 264.16 254.3174 90)
+			(at 263.65 255.56 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 1.05 1.05)
 				)
-				(justify right)
 			)
 		)
 		(property "Value" "LED GREEN"
-			(at 264.16 256.8574 90)
+			(at 265.75 255.56 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 1.05 1.05)
 				)
-				(justify right)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_0805_2012Metric"
+		(property "Footprint" "xtech:LED_0805_2012Metric_P2mm"
 			(at 260.35 254 0)
 			(hide yes)
 			(show_name no)
@@ -14203,31 +14399,28 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "184b52dd-1032-4511-9e72-281c281e2ea7")
 		(property "Reference" "D29"
-			(at 271.78 254.3174 90)
+			(at 271.27 255.56 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 1.05 1.05)
 				)
-				(justify right)
 			)
 		)
 		(property "Value" "LED GREEN"
-			(at 271.78 256.8574 90)
+			(at 273.37 255.56 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 1.05 1.05)
 				)
-				(justify right)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_0805_2012Metric"
+		(property "Footprint" "xtech:LED_0805_2012Metric_P2mm"
 			(at 267.97 254 0)
 			(hide yes)
 			(show_name no)
@@ -16301,7 +16494,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/19fb9d121ec124c867093c26b2505da9.pdf?productCode=C2692707"
 			(at 365.76 215.9 0)
 			(hide yes)
 			(show_name no)
@@ -16312,7 +16505,7 @@
 				)
 			)
 		)
-		(property "Description" "Resistor"
+		(property "Description" "Thin film, ±10 ppm/°C, 100 mW, 0603"
 			(at 365.76 215.9 0)
 			(hide yes)
 			(show_name no)
@@ -16807,7 +17000,7 @@
 				)
 			)
 		)
-		(property "Manufacturer_Name" ""
+		(property "Manufacturer_Name" "RESI"
 			(at 365.76 215.9 0)
 			(hide yes)
 			(show_name no)
@@ -16818,7 +17011,7 @@
 				)
 			)
 		)
-		(property "Manufacturer_Part_Number" ""
+		(property "Manufacturer_Part_Number" "PTFR0603B15K0N9"
 			(at 365.76 215.9 0)
 			(hide yes)
 			(show_name no)
@@ -19027,31 +19220,28 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "375ef249-1d61-4d40-8718-6fd6679f35c4")
 		(property "Reference" "D5"
-			(at 256.54 254.3174 90)
+			(at 256.03 255.56 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 1.05 1.05)
 				)
-				(justify right)
 			)
 		)
 		(property "Value" "LED GREEN"
-			(at 256.54 256.8574 90)
+			(at 258.13 255.56 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 1.05 1.05)
 				)
-				(justify right)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_0805_2012Metric"
+		(property "Footprint" "xtech:LED_0805_2012Metric_P2mm"
 			(at 252.73 254 0)
 			(hide yes)
 			(show_name no)
@@ -20643,7 +20833,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "16.2k 1%"
+		(property "Value" "16.5k 0.1%"
 			(at 294.64 215.8999 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20665,7 +20855,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/46d7760c582640714d605308a25a220a.pdf?productCode=C728584"
 			(at 292.1 214.63 0)
 			(hide yes)
 			(show_name no)
@@ -20676,7 +20866,7 @@
 				)
 			)
 		)
-		(property "Description" "Resistor"
+		(property "Description" "Thin film, ±25 ppm/°C, 100 mW, 0603"
 			(at 292.1 214.63 0)
 			(hide yes)
 			(show_name no)
@@ -20687,7 +20877,7 @@
 				)
 			)
 		)
-		(property "JLC" "C22885"
+		(property "JLC" "C728584"
 			(at 292.1 214.63 0)
 			(hide yes)
 			(show_name no)
@@ -21171,7 +21361,7 @@
 				)
 			)
 		)
-		(property "Manufacturer_Name" ""
+		(property "Manufacturer_Name" "YAGEO"
 			(at 292.1 214.63 0)
 			(hide yes)
 			(show_name no)
@@ -21182,7 +21372,7 @@
 				)
 			)
 		)
-		(property "Manufacturer_Part_Number" ""
+		(property "Manufacturer_Part_Number" "RT0603BRD0716K5L"
 			(at 292.1 214.63 0)
 			(hide yes)
 			(show_name no)
@@ -21906,7 +22096,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "12.1k 1%"
+		(property "Value" "12.1k 0.1%"
 			(at 402.59 217.1699 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21928,7 +22118,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/46d7760c582640714d605308a25a220a.pdf?productCode=C860095"
 			(at 400.05 215.9 0)
 			(hide yes)
 			(show_name no)
@@ -21939,7 +22129,7 @@
 				)
 			)
 		)
-		(property "Description" "Resistor"
+		(property "Description" "Thin film, ±10 ppm/°C, 100 mW, 0603"
 			(at 400.05 215.9 0)
 			(hide yes)
 			(show_name no)
@@ -21950,7 +22140,7 @@
 				)
 			)
 		)
-		(property "JLC" "C22864"
+		(property "JLC" "C860095"
 			(at 400.05 215.9 0)
 			(hide yes)
 			(show_name no)
@@ -22434,7 +22624,7 @@
 				)
 			)
 		)
-		(property "Manufacturer_Name" ""
+		(property "Manufacturer_Name" "YAGEO"
 			(at 400.05 215.9 0)
 			(hide yes)
 			(show_name no)
@@ -22445,7 +22635,7 @@
 				)
 			)
 		)
-		(property "Manufacturer_Part_Number" ""
+		(property "Manufacturer_Part_Number" "RT0603BRB0712K1L"
 			(at 400.05 215.9 0)
 			(hide yes)
 			(show_name no)
@@ -24613,7 +24803,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_0805_2012Metric"
+		(property "Footprint" "xtech:LED_0805_2012Metric_P2mm"
 			(at 48.26 24.13 0)
 			(hide yes)
 			(show_name no)
@@ -26263,7 +26453,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/46d7760c582640714d605308a25a220a.pdf?productCode=C860252"
 			(at 422.91 129.54 0)
 			(hide yes)
 			(show_name no)
@@ -26274,7 +26464,7 @@
 				)
 			)
 		)
-		(property "Description" "Resistor"
+		(property "Description" "Thin film, ±10 ppm/°C, 100 mW, 0603"
 			(at 422.91 129.54 0)
 			(hide yes)
 			(show_name no)
@@ -26285,7 +26475,7 @@
 				)
 			)
 		)
-		(property "JLC" "C705752"
+		(property "JLC" "C860252"
 			(at 422.91 129.54 0)
 			(hide yes)
 			(show_name no)
@@ -26769,7 +26959,7 @@
 				)
 			)
 		)
-		(property "Manufacturer_Name" ""
+		(property "Manufacturer_Name" "YAGEO"
 			(at 422.91 129.54 0)
 			(hide yes)
 			(show_name no)
@@ -26780,7 +26970,7 @@
 				)
 			)
 		)
-		(property "Manufacturer_Part_Number" ""
+		(property "Manufacturer_Part_Number" "RT0603BRB07249KL"
 			(at 422.91 129.54 0)
 			(hide yes)
 			(show_name no)
@@ -31136,7 +31326,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:D_Schottky")
+		(lib_id "Device:D")
 		(at 198.12 93.98 90)
 		(unit 1)
 		(body_style 1)
@@ -31164,7 +31354,7 @@
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 1 1)
 				)
 				(justify right)
 			)
@@ -31180,7 +31370,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.vishay.com/docs/95790/vs-2efh02hm3.pdf"
 			(at 198.12 93.98 0)
 			(hide yes)
 			(show_name no)
@@ -31191,7 +31381,7 @@
 				)
 			)
 		)
-		(property "Description" "Schottky diode"
+		(property "Description" "Vishay hyperfast rectifier, 200 V, 2 A, SMF"
 			(at 198.12 93.98 0)
 			(hide yes)
 			(show_name no)
@@ -32405,7 +32595,7 @@
 		(exclude_from_sim no)
 		(in_bom no)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp yes)
 		(uuid "9e871d91-6a10-4eed-a9b7-bbd4b666faf0")
 		(property "Reference" "TP2"
@@ -33694,7 +33884,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/46d7760c582640714d605308a25a220a.pdf?productCode=C723637"
 			(at 240.03 214.63 0)
 			(hide yes)
 			(show_name no)
@@ -33705,7 +33895,7 @@
 				)
 			)
 		)
-		(property "Description" "Resistor"
+		(property "Description" "Thin film, ±25 ppm/°C, 100 mW, 0603"
 			(at 240.03 214.63 0)
 			(hide yes)
 			(show_name no)
@@ -33716,7 +33906,7 @@
 				)
 			)
 		)
-		(property "JLC" "C4184"
+		(property "JLC" "C723637"
 			(at 240.03 214.63 0)
 			(hide yes)
 			(show_name no)
@@ -34200,7 +34390,7 @@
 				)
 			)
 		)
-		(property "Manufacturer_Name" ""
+		(property "Manufacturer_Name" "YAGEO"
 			(at 240.03 214.63 0)
 			(hide yes)
 			(show_name no)
@@ -34211,7 +34401,7 @@
 				)
 			)
 		)
-		(property "Manufacturer_Part_Number" ""
+		(property "Manufacturer_Part_Number" "RT0603BRD0720KL"
 			(at 240.03 214.63 0)
 			(hide yes)
 			(show_name no)
@@ -36976,7 +37166,7 @@
 		(fields_autoplaced yes)
 		(uuid "adfcc50d-d60e-40a1-91f9-23fd94be883d")
 		(property "Reference" "C12"
-			(at 403.86 135.8899 0)
+			(at 410.21 118.11 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -36987,7 +37177,7 @@
 			)
 		)
 		(property "Value" "100nF@50V"
-			(at 403.86 138.4299 0)
+			(at 410.21 120.65 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -42326,7 +42516,7 @@
 		(exclude_from_sim yes)
 		(in_bom no)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "c06196b2-c1b0-4c24-897e-05c7f792a946")
@@ -42342,7 +42532,7 @@
 			)
 		)
 		(property "Value" "SolderJumper_2_Open"
-			(at 314.96 184.1499 90)
+			(at 314.96 190.5 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -42539,7 +42729,7 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom no)
+		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
@@ -43877,8 +44067,8 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:R")
-		(at 88.9 168.91 270)
+		(lib_id "Device:D_Zener")
+		(at 88.9 168.91 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -43888,29 +44078,27 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "c42c803c-731e-4398-9db1-f7d008135557")
-		(property "Reference" "R75"
-			(at 90.1701 171.45 0)
+		(property "Reference" "D40"
+			(at 88.9 163.83 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
-		(property "Value" "10k"
-			(at 87.6301 171.45 0)
+		(property "Value" "BZX384-B4V7,115"
+			(at 88.9 166.37 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+		(property "Footprint" "Diode_SMD:D_SOD-323"
 			(at 88.9 167.132 90)
 			(hide yes)
 			(show_name no)
@@ -43921,7 +44109,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://assets.nexperia.com/documents/data-sheet/BZX384_SER.pdf"
 			(at 88.9 168.91 0)
 			(hide yes)
 			(show_name no)
@@ -43932,7 +44120,7 @@
 				)
 			)
 		)
-		(property "Description" "Resistor"
+		(property "Description" "Zener diode"
 			(at 88.9 168.91 0)
 			(hide yes)
 			(show_name no)
@@ -43943,7 +44131,7 @@
 				)
 			)
 		)
-		(property "JLC" "C25744"
+		(property "JLC" "C179389"
 			(at 88.9 168.91 0)
 			(hide yes)
 			(show_name no)
@@ -44502,7 +44690,7 @@
 		(instances
 			(project "hw-charger"
 				(path "/e12e8a63-1d1b-4736-9aba-a87a258b2b11/06123601-78a7-45a5-9135-d0172885f72e"
-					(reference "R75")
+					(reference "D40")
 					(unit 1)
 				)
 			)
@@ -45147,7 +45335,7 @@
 		(exclude_from_sim yes)
 		(in_bom no)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "c48369d5-5d04-4aef-8ed1-45927a6dc30d")
@@ -45764,7 +45952,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:D_Schottky")
+		(lib_id "Device:D")
 		(at 215.9 93.98 90)
 		(unit 1)
 		(body_style 1)
@@ -45808,7 +45996,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.vishay.com/docs/95790/vs-2efh02hm3.pdf"
 			(at 215.9 93.98 0)
 			(hide yes)
 			(show_name no)
@@ -45819,7 +46007,7 @@
 				)
 			)
 		)
-		(property "Description" "Schottky diode"
+		(property "Description" "Vishay hyperfast rectifier, 200 V, 2 A, SMF"
 			(at 215.9 93.98 0)
 			(hide yes)
 			(show_name no)
@@ -47042,25 +47230,25 @@
 		(fields_autoplaced yes)
 		(uuid "c6ce4f0a-2674-4954-9963-eca6ba34dcd2")
 		(property "Reference" "J2"
-			(at 307.34 182.8799 90)
+			(at 293.37 181.61 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify right)
+				(justify left)
 			)
 		)
 		(property "Value" "Conn_02x04_Odd_Even"
-			(at 307.34 185.4199 90)
+			(at 293.37 184.15 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify right)
+				(justify left)
 			)
 		)
 		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_2x04_P2.54mm_Vertical"
@@ -47912,7 +48100,7 @@
 		(exclude_from_sim yes)
 		(in_bom no)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "cb85663d-c413-41dc-b7cd-5efd33cc7731")
@@ -48163,7 +48351,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/74181970cd14b8fc9b92adea3fbf509f.pdf?productCode=C278545"
 			(at 347.98 215.9 0)
 			(hide yes)
 			(show_name no)
@@ -48669,7 +48857,7 @@
 				)
 			)
 		)
-		(property "Manufacturer_Name" ""
+		(property "Manufacturer_Name" "PANASONIC"
 			(at 347.98 215.9 0)
 			(hide yes)
 			(show_name no)
@@ -48680,7 +48868,7 @@
 				)
 			)
 		)
-		(property "Manufacturer_Part_Number" ""
+		(property "Manufacturer_Part_Number" "ERA3AEB224V"
 			(at 347.98 215.9 0)
 			(hide yes)
 			(show_name no)
@@ -53338,7 +53526,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "100k"
+		(property "Value" "47kR"
 			(at 105.41 165.0999 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -53349,7 +53537,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 101.092 163.83 90)
 			(hide yes)
 			(show_name no)
@@ -53382,7 +53570,7 @@
 				)
 			)
 		)
-		(property "JLC" "C25741"
+		(property "JLC" "C25819"
 			(at 102.87 163.83 0)
 			(hide yes)
 			(show_name no)

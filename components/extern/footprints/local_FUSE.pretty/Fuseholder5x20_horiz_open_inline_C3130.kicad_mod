@@ -17,7 +17,7 @@
 			)
 		)
 	)
-	(property "Value" "PWR Fuse 2.5A"
+	(property "Value" "Fuse"
 		(at 11.27 5.08 180)
 		(layer "F.Fab")
 		(hide yes)
@@ -42,7 +42,7 @@
 			)
 		)
 	)
-	(property "Description" "You will need a pair of holders"
+	(property "Description" "Fuse pads only. Order two C3130 clips and one cartridge separately."
 		(at 123.675 46.35 180)
 		(layer "F.Fab")
 		(hide yes)
@@ -66,7 +66,7 @@
 			)
 		)
 	)
-	(property "Stock_PN" "FH-FC-202-24"
+	(property "Stock_PN" ""
 		(at 0 0 180)
 		(layer "F.Fab")
 		(hide yes)
@@ -78,7 +78,7 @@
 			)
 		)
 	)
-	(property "JLC" "C3117"
+	(property "JLC" ""
 		(at 0 0 0)
 		(unlocked yes)
 		(layer "F.Fab")
@@ -91,7 +91,7 @@
 			)
 		)
 	)
-	(attr through_hole)
+	(attr through_hole exclude_from_pos_files exclude_from_bom)
 	(duplicate_pad_numbers_are_jumpers no)
 	(fp_line
 		(start -3 -3.5)
