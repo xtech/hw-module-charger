@@ -31,11 +31,15 @@ def check_netlist(path):
     for ref, (jlc, mpn, ohms, _) in PARTS.items():
         p = parts[ref]
         value = p.findtext("value").replace("kR", "k")
-        if (ref in dnp or value != f"{ohms / 1000:g}k 0.1%"
+        if (ref in dnp or p.find("property[@name='exclude_from_bom']") is not None
+                or value != f"{ohms / 1000:g}k 0.1%"
                 or p.findtext("fields/field[@name='JLC']") != jlc
                 or p.findtext("fields/field[@name='Manufacturer_Part_Number']") != mpn):
             raise SystemExit(f"{ref} must be {ohms} ohms, 0.1%, {mpn} ({jlc})")
 
+    if (parts["JP3"].findtext("value") != "SolderJumper_2_Open"
+            or "Open" not in parts["JP3"].findtext("footprint")):
+        raise SystemExit("Check JP3 is open")
     fb, fbg, pack = nets["U27", 12], nets["U27", 11], nets["J3", 1]
     if (len({fb, fbg, pack}) != 3 or nets["R33", 1] != pack or nets["R33", 2] != fb
             or nets["R67", 1] != pack):
@@ -50,6 +54,7 @@ def check_netlist(path):
         if (nets["J2", pin - 1] != fb or actual != {("J2", pin)} | {(r, 1) for r in expected}
                 or any(nets[r, 2] != fbg for r in expected)):
             raise SystemExit(f"Unexpected wiring on J2 pair {pin - 1}-{pin}")
+    return root
 
 
 def pack_voltage(bottoms, corner, delta_k):
