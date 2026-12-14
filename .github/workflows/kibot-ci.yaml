@@ -39,7 +39,7 @@ jobs:
           verbose: 1
       - uses: actions/upload-artifact@v4
         with:
-          name: "${{ env.BOARD_NAME }}-${{ github.ref_name }}"  # Use the tag as the artifact name
+          name: "${{ env.BOARD_NAME }}-${{ github.sha }}"
           path: release
 
   tagged-release:
