@@ -4803,7 +4803,7 @@
 				(pins "1" "2")
 			)
 		)
-		(attr through_hole exclude_from_bom dnp)
+		(attr through_hole exclude_from_pos_files exclude_from_bom dnp)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start -1.38 3.92)
@@ -11785,7 +11785,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://atta.szlcsc.com/upload/public/pdf/source/20250915/57CC6EABD43D6A061D91266796DFCD7A.pdf"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -11902,7 +11902,7 @@
 				)
 			)
 		)
-		(property "Manufacturer_Name" ""
+		(property "Manufacturer_Name" "XKB Connection"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -11915,7 +11915,7 @@
 				)
 			)
 		)
-		(property "Manufacturer_Part_Number" ""
+		(property "Manufacturer_Part_Number" "X6521WV-2x05H-C60D30"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -14276,7 +14276,7 @@
 			)
 		)
 		(zone_connect 1)
-		(attr exclude_from_bom)
+		(attr exclude_from_pos_files exclude_from_bom)
 		(net_tie_pad_groups "1, 2")
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_poly
@@ -24132,7 +24132,7 @@
 			)
 		)
 		(zone_connect 1)
-		(attr exclude_from_bom)
+		(attr exclude_from_pos_files exclude_from_bom)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start -1.4 1)
@@ -28710,7 +28710,7 @@
 				)
 			)
 		)
-		(property "Value" "TS Select"
+		(property "Value" "CE Select"
 			(at 0 7.46 90)
 			(layer "F.Fab")
 			(uuid "a68ae9aa-5de6-4b8d-a4ec-51b56205e834")
@@ -29418,7 +29418,7 @@
 				(pins "1" "2" "3")
 			)
 		)
-		(attr through_hole exclude_from_bom)
+		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start -1.38 6.46)
@@ -31121,6 +31121,7 @@
 			(at 0 2.5 90)
 			(unlocked yes)
 			(layer "F.SilkS")
+			(hide yes)
 			(uuid "f518a230-74f9-41f1-8b50-b4c8e1ae4cd5")
 			(effects
 				(font
@@ -31839,7 +31840,7 @@
 				(pins)
 			)
 		)
-		(attr smd)
+		(attr exclude_from_pos_files)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start 0 -1)
@@ -35320,7 +35321,7 @@
 				(pins "1")
 			)
 		)
-		(attr exclude_from_bom)
+		(attr exclude_from_pos_files exclude_from_bom)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_circle
 			(center 0 0)
@@ -37378,7 +37379,7 @@
 				(pins)
 			)
 		)
-		(attr smd)
+		(attr exclude_from_pos_files)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start -1 0)
@@ -39691,7 +39692,7 @@
 				(pins "1")
 			)
 		)
-		(attr exclude_from_bom)
+		(attr exclude_from_pos_files exclude_from_bom)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_circle
 			(center 0 0)
@@ -41861,11 +41862,11 @@
 			)
 		)
 	)
-	(footprint "local_Symbols:RoHS_9x4mm"
+	(footprint "xtech:RoHS_9x4mm"
 		(layer "F.Cu")
 		(uuid "6073aff8-c9b2-46ae-9aa5-5c545792cc7d")
 		(at 77.395883 200.978139)
-		(property "Reference" "REF**"
+		(property "Reference" "LOGO1"
 			(at 0 -0.5 0)
 			(unlocked yes)
 			(layer "F.SilkS")
@@ -41916,7 +41917,7 @@
 				)
 			)
 		)
-		(attr smd board_only exclude_from_pos_files exclude_from_bom)
+		(attr board_only exclude_from_pos_files exclude_from_bom)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_poly
 			(pts
@@ -44222,7 +44223,7 @@
 				(pins "1")
 			)
 		)
-		(attr exclude_from_bom)
+		(attr exclude_from_pos_files exclude_from_bom)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_circle
 			(center 0 0)
@@ -54648,7 +54649,7 @@
 				)
 			)
 		)
-		(property "Value" "Fuse Holder"
+		(property "Value" "Fuse Clip"
 			(at 0 1 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -55350,7 +55351,7 @@
 				)
 			)
 		)
-		(property "FT Rotation Offset" "90"
+		(property "FT Rotation Offset" ""
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -55372,7 +55373,7 @@
 				(pins)
 			)
 		)
-		(attr smd)
+		(attr exclude_from_pos_files)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start -1 0)
@@ -55649,7 +55650,7 @@
 				(pins)
 			)
 		)
-		(attr smd)
+		(attr exclude_from_pos_files)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start -1 0)
@@ -62157,7 +62158,7 @@
 				)
 			)
 		)
-		(property "Value" "Fuse Holder"
+		(property "Value" "Fuse Clip"
 			(at 0 1 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -62208,7 +62209,7 @@
 				)
 			)
 		)
-		(property "FT Rotation Offset" "-90"
+		(property "FT Rotation Offset" ""
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -62867,7 +62868,7 @@
 				(pins)
 			)
 		)
-		(attr smd)
+		(attr exclude_from_pos_files)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start 0 -1)
@@ -64033,7 +64034,7 @@
 				)
 			)
 		)
-		(property "Value" "Fuse Holder"
+		(property "Value" "Fuse Clip"
 			(at 0 1 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -64735,7 +64736,7 @@
 				)
 			)
 		)
-		(property "FT Rotation Offset" "90"
+		(property "FT Rotation Offset" ""
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -64757,7 +64758,7 @@
 				(pins)
 			)
 		)
-		(attr smd)
+		(attr exclude_from_pos_files)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start 0 -1)
@@ -71785,7 +71786,7 @@
 			)
 		)
 		(zone_connect 1)
-		(attr exclude_from_bom)
+		(attr exclude_from_pos_files exclude_from_bom)
 		(net_tie_pad_groups "1, 2")
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_poly
@@ -77051,7 +77052,7 @@
 				(pins)
 			)
 		)
-		(attr smd)
+		(attr exclude_from_pos_files)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start 0 -1)
@@ -77276,7 +77277,7 @@
 				)
 			)
 		)
-		(property "Value" "Fuse Holder"
+		(property "Value" "Fuse Clip"
 			(at 0 1 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -77978,7 +77979,7 @@
 				)
 			)
 		)
-		(property "FT Rotation Offset" "-90"
+		(property "FT Rotation Offset" ""
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -78000,7 +78001,7 @@
 				(pins)
 			)
 		)
-		(attr smd)
+		(attr exclude_from_pos_files)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start -1 0)
@@ -79869,7 +79870,7 @@
 				(pins "1" "2" "3")
 			)
 		)
-		(attr through_hole exclude_from_bom)
+		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start -1.38 -1.38)
@@ -83128,7 +83129,7 @@
 				)
 			)
 		)
-		(property "Description" "20mm 5.2mm Clip Cylindrical 插件,P=4.8mm Fuseholders ROHS"
+		(property "Description" "Fuse pads only. Fit U14, U16 and U75 by hand."
 			(at 123.675 46.35 270)
 			(layer "F.Fab")
 			(hide yes)
@@ -83152,7 +83153,7 @@
 				)
 			)
 		)
-		(property "Stock_PN" "FH-FC-202-24"
+		(property "Stock_PN" ""
 			(at 0 0 270)
 			(layer "F.Fab")
 			(hide yes)
@@ -83164,7 +83165,7 @@
 				)
 			)
 		)
-		(property "JLC" "C3130"
+		(property "JLC" ""
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -83177,7 +83178,7 @@
 				)
 			)
 		)
-		(property "Part Number" "https://aliexpress.com/item/4000318714025.html"
+		(property "Part Number" ""
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -83850,7 +83851,7 @@
 				(pins "1" "2")
 			)
 		)
-		(attr through_hole)
+		(attr through_hole exclude_from_pos_files exclude_from_bom)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start 23 -3.5)
@@ -88463,7 +88464,7 @@
 			)
 		)
 		(zone_connect 2)
-		(attr exclude_from_bom)
+		(attr exclude_from_pos_files exclude_from_bom)
 		(net_tie_pad_groups "1, 2")
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_poly
@@ -94082,6 +94083,19 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "ac1a8785-7918-4eb8-a312-fe7ae61f4613")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "JLC" "C92717"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "f2338e38-610f-4766-8742-e81605f792a1")
 			(effects
 				(font
 					(size 1 1)
@@ -102612,7 +102626,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/3d29bdcdc3c46ec127d6db22edd72e83.pdf?productCode=C22452"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -102638,7 +102652,7 @@
 				)
 			)
 		)
-		(property "Digikey" "3757-SB54AFC_R1_00001CT-ND"
+		(property "Digikey" ""
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -102651,7 +102665,7 @@
 				)
 			)
 		)
-		(property "Part Number" "SB54AFC_R1_00001"
+		(property "Part Number" "SS54"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -103262,7 +103276,7 @@
 				)
 			)
 		)
-		(property "Manufacturer_Name" ""
+		(property "Manufacturer_Name" "MDD"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -106039,7 +106053,7 @@
 				(pins)
 			)
 		)
-		(attr smd)
+		(attr exclude_from_pos_files)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start -1 0)
@@ -107978,7 +107992,7 @@
 				)
 			)
 		)
-		(property "Description" "20mm 5.2mm Clip Cylindrical 插件,P=4.8mm Fuseholders ROHS"
+		(property "Description" "Fuse pads only. Fit U15, U17 and U74 by hand."
 			(at 123.675 46.35 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -108002,7 +108016,7 @@
 				)
 			)
 		)
-		(property "Stock_PN" "FH-FC-202-24"
+		(property "Stock_PN" ""
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -108014,7 +108028,7 @@
 				)
 			)
 		)
-		(property "JLC" "C3130"
+		(property "JLC" ""
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -108027,7 +108041,7 @@
 				)
 			)
 		)
-		(property "Part Number" "https://aliexpress.com/item/4000318714025.html"
+		(property "Part Number" ""
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -108700,7 +108714,7 @@
 				(pins "1" "2")
 			)
 		)
-		(attr through_hole)
+		(attr through_hole exclude_from_pos_files exclude_from_bom)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start 23 3.5)
@@ -110884,7 +110898,7 @@
 				(pins)
 			)
 		)
-		(attr smd)
+		(attr exclude_from_pos_files)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start 0 -1)
@@ -113439,7 +113453,7 @@
 				(pins "1")
 			)
 		)
-		(attr exclude_from_bom)
+		(attr exclude_from_pos_files exclude_from_bom)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_circle
 			(center 0 0)

@@ -9577,7 +9577,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://atta.szlcsc.com/upload/public/pdf/source/20250915/57CC6EABD43D6A061D91266796DFCD7A.pdf"
 			(at 96.52 215.9 0)
 			(hide yes)
 			(show_name no)
@@ -9676,7 +9676,7 @@
 				)
 			)
 		)
-		(property "Manufacturer_Name" ""
+		(property "Manufacturer_Name" "XKB Connection"
 			(at 96.52 215.9 0)
 			(hide yes)
 			(show_name no)
@@ -9687,7 +9687,7 @@
 				)
 			)
 		)
-		(property "Manufacturer_Part_Number" ""
+		(property "Manufacturer_Part_Number" "X6521WV-2x05H-C60D30"
 			(at 96.52 215.9 0)
 			(hide yes)
 			(show_name no)
@@ -13145,7 +13145,7 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom no)
+		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
@@ -13160,7 +13160,7 @@
 				)
 			)
 		)
-		(property "Value" "TS Select"
+		(property "Value" "CE Select"
 			(at 94.234 176.022 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -32604,7 +32604,7 @@
 		(exclude_from_sim no)
 		(in_bom no)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp yes)
 		(uuid "9e871d91-6a10-4eed-a9b7-bbd4b666faf0")
 		(property "Reference" "TP2"
@@ -42525,7 +42525,7 @@
 		(exclude_from_sim yes)
 		(in_bom no)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "c06196b2-c1b0-4c24-897e-05c7f792a946")
@@ -42738,7 +42738,7 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom no)
+		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
@@ -45344,7 +45344,7 @@
 		(exclude_from_sim yes)
 		(in_bom no)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "c48369d5-5d04-4aef-8ed1-45927a6dc30d")
@@ -48109,7 +48109,7 @@
 		(exclude_from_sim yes)
 		(in_bom no)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "cb85663d-c413-41dc-b7cd-5efd33cc7731")
