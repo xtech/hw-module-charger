@@ -21,12 +21,17 @@ BOTTOMS = ({"R87"}, {"R23"}, {"R80", "R86"}, {"R93"})
 def check_netlist(path):
     root = ET.parse(path)
     parts = {p.get("ref"): p for p in root.findall("components/comp")}
-    nets = {(p.get("ref"), int(p.get("pin"))): net.get("code")
-            for net in root.findall("nets/net") for p in net.findall("node")
-            if p.get("pin").isdigit()}
+    nets = {(p.get("ref"), p.get("pin")): net.get("code")
+            for net in root.findall("nets/net") for p in net.findall("node")}
     dnp = {ref for ref, p in parts.items() if p.find("property[@name='dnp']") is not None}
     if not {"R71", "R88", "R94", "R95", "R96", "C11", "C49"} <= dnp:
         raise SystemExit("Unexpected population of optional FB parts")
+
+    for ref, jlc in (("U27", "C19272232"), ("J2", "C5383105")):
+        p = parts[ref]
+        if (ref in dnp or p.find("property[@name='exclude_from_bom']") is not None
+                or p.findtext("fields/field[@name='JLC']") != jlc):
+            raise SystemExit(f"Check {ref} is fitted with {jlc}")
 
     for ref, (jlc, mpn, ohms, _) in PARTS.items():
         p = parts[ref]
@@ -40,19 +45,21 @@ def check_netlist(path):
     if (parts["JP3"].findtext("value") != "SolderJumper_2_Open"
             or "Open" not in parts["JP3"].findtext("footprint")):
         raise SystemExit("Check JP3 is open")
-    fb, fbg, pack = nets["U27", 12], nets["U27", 11], nets["J3", 1]
-    if (len({fb, fbg, pack}) != 3 or nets["R33", 1] != pack or nets["R33", 2] != fb
-            or nets["R67", 1] != pack):
+    fb, fbg, pack = nets["U27", "12"], nets["U27", "11"], nets["J3", "1"]
+    if len({fb, fbg, pack}) != 3 or nets["R33", "1"] != pack or nets["R67", "1"] != pack:
         raise SystemExit("Check R33, pack sense and FB wiring")
-    for net, expected in [(fb, {"R33"}), (fbg, set().union(*BOTTOMS))]:
-        resistors = {ref for (ref, _), n in nets.items() if n == net and ref.startswith("R")}
-        if resistors - dnp != expected:
-            raise SystemExit("Unexpected resistor on FB or FBG")
+
+    def fitted_nodes(net):
+        return {key for key, n in nets.items() if n == net and key[0] not in dnp}
+
+    common = {("J2", str(i)) for i in range(1, 8, 2)}
+    expected_fb = {("U27", "12"), ("R33", "2"), ("JP3", "2")} | common
+    expected_fbg = {("U27", "11")} | {(r, "2") for r in set().union(*BOTTOMS)}
+    if fitted_nodes(fb) != expected_fb or fitted_nodes(fbg) != expected_fbg:
+        raise SystemExit("Unexpected wiring on FB or FBG")
     for pin, expected in zip(range(2, 9, 2), BOTTOMS):
-        branch = nets["J2", pin]
-        actual = {(ref, n) for (ref, n), net in nets.items() if net == branch and ref not in dnp}
-        if (nets["J2", pin - 1] != fb or actual != {("J2", pin)} | {(r, 1) for r in expected}
-                or any(nets[r, 2] != fbg for r in expected)):
+        branch = nets["J2", str(pin)]
+        if fitted_nodes(branch) != {("J2", str(pin))} | {(r, "1") for r in expected}:
             raise SystemExit(f"Unexpected wiring on J2 pair {pin - 1}-{pin}")
     return root
 

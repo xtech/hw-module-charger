@@ -41,6 +41,7 @@ def check_parts(path):
         check_part(ref, "C356459", "Fuse 2A")
     check_part("L4", "C408487", "10uH")
     check_part("R74", "C227577", "133k")
+    check_part("J4", "C706895", "Conn_02x05_Odd_Even")
     for ref, bridge in (("JP2", "Bridged2Bar"), ("JP4", "Bridged")):
         if (components[ref].findtext("value") != "SolderJumper_2_Bridged"
                 or f"_{bridge}_" not in components[ref].findtext("footprint")):
