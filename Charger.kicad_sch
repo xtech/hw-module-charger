@@ -13770,31 +13770,28 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "14c5648b-f297-4af8-8e9e-060b50f5f129")
 		(property "Reference" "D6"
-			(at 264.16 254.3174 90)
+			(at 263.65 255.56 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 1.05 1.05)
 				)
-				(justify right)
 			)
 		)
 		(property "Value" "LED GREEN"
-			(at 264.16 256.8574 90)
+			(at 265.75 255.56 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 1.05 1.05)
 				)
-				(justify right)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_0805_2012Metric"
+		(property "Footprint" "xtech:LED_0805_2012Metric_P2mm"
 			(at 260.35 254 0)
 			(hide yes)
 			(show_name no)
@@ -14402,31 +14399,28 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "184b52dd-1032-4511-9e72-281c281e2ea7")
 		(property "Reference" "D29"
-			(at 271.78 254.3174 90)
+			(at 271.27 255.56 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 1.05 1.05)
 				)
-				(justify right)
 			)
 		)
 		(property "Value" "LED GREEN"
-			(at 271.78 256.8574 90)
+			(at 273.37 255.56 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 1.05 1.05)
 				)
-				(justify right)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_0805_2012Metric"
+		(property "Footprint" "xtech:LED_0805_2012Metric_P2mm"
 			(at 267.97 254 0)
 			(hide yes)
 			(show_name no)
@@ -19226,31 +19220,28 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "375ef249-1d61-4d40-8718-6fd6679f35c4")
 		(property "Reference" "D5"
-			(at 256.54 254.3174 90)
+			(at 256.03 255.56 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 1.05 1.05)
 				)
-				(justify right)
 			)
 		)
 		(property "Value" "LED GREEN"
-			(at 256.54 256.8574 90)
+			(at 258.13 255.56 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 1.05 1.05)
 				)
-				(justify right)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_0805_2012Metric"
+		(property "Footprint" "xtech:LED_0805_2012Metric_P2mm"
 			(at 252.73 254 0)
 			(hide yes)
 			(show_name no)
@@ -24812,7 +24803,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_0805_2012Metric"
+		(property "Footprint" "xtech:LED_0805_2012Metric_P2mm"
 			(at 48.26 24.13 0)
 			(hide yes)
 			(show_name no)

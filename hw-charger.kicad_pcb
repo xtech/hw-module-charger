@@ -25980,11 +25980,11 @@
 			)
 		)
 	)
-	(footprint "LED_SMD:LED_0805_2012Metric"
+	(footprint "xtech:LED_0805_2012Metric_P2mm"
 		(layer "F.Cu")
 		(uuid "41c78575-9be8-43da-9dae-4c282306bf0a")
 		(at 119.9 151)
-		(descr "LED SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC_7351 nominal, (Body size source: https://docs.google.com/spreadsheets/d/1BsfQQcO9C6DZCsRaXUlFlo91Tg2WpOkGARC1WS5S8t0/edit?usp=sharing), generated with kicad-footprint-generator")
+		(descr "LED 0805 for 2 mm row pitch, reduced vertical silk extent. Derived from KiCad LED_SMD:LED_0805_2012Metric, KiCad Library team, CC-BY-SA-4.0 with exception (https://www.kicad.org/libraries/license/).")
 		(tags "LED")
 		(property "Reference" "D39"
 			(at 0 -1.65 0)
@@ -26711,8 +26711,8 @@
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
-			(start -1.685 -0.96)
-			(end -1.685 0.96)
+			(start -1.685 -0.88)
+			(end -1.685 0.88)
 			(stroke
 				(width 0.12)
 				(type solid)
@@ -26721,8 +26721,8 @@
 			(uuid "120fb57c-a89f-4f1f-b848-028f1340dfb4")
 		)
 		(fp_line
-			(start -1.685 0.96)
-			(end 1 0.96)
+			(start -1.685 0.88)
+			(end 1 0.88)
 			(stroke
 				(width 0.12)
 				(type solid)
@@ -26731,8 +26731,8 @@
 			(uuid "f5ad0cdc-430a-4204-89f4-260dd0ace1ea")
 		)
 		(fp_line
-			(start 1 -0.96)
-			(end -1.685 -0.96)
+			(start 1 -0.88)
+			(end -1.685 -0.88)
 			(stroke
 				(width 0.12)
 				(type solid)
@@ -55686,11 +55686,11 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "LED_SMD:LED_0805_2012Metric"
+	(footprint "xtech:LED_0805_2012Metric_P2mm"
 		(layer "F.Cu")
 		(uuid "8cbd4624-2748-43b1-9078-73e3d352c477")
 		(at 119.9 153)
-		(descr "LED SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC_7351 nominal, (Body size source: https://docs.google.com/spreadsheets/d/1BsfQQcO9C6DZCsRaXUlFlo91Tg2WpOkGARC1WS5S8t0/edit?usp=sharing), generated with kicad-footprint-generator")
+		(descr "LED 0805 for 2 mm row pitch, reduced vertical silk extent. Derived from KiCad LED_SMD:LED_0805_2012Metric, KiCad Library team, CC-BY-SA-4.0 with exception (https://www.kicad.org/libraries/license/).")
 		(tags "LED")
 		(property "Reference" "D29"
 			(at 0 -1.65 0)
@@ -56418,8 +56418,8 @@
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
-			(start -1.685 -0.96)
-			(end -1.685 0.96)
+			(start -1.685 -0.88)
+			(end -1.685 0.88)
 			(stroke
 				(width 0.12)
 				(type solid)
@@ -56428,8 +56428,8 @@
 			(uuid "1ec154fb-e8e7-4e3b-8a38-710de80a2cff")
 		)
 		(fp_line
-			(start -1.685 0.96)
-			(end 1 0.96)
+			(start -1.685 0.88)
+			(end 1 0.88)
 			(stroke
 				(width 0.12)
 				(type solid)
@@ -56438,8 +56438,8 @@
 			(uuid "9ad55721-1055-4221-9008-ee515b8d8da2")
 		)
 		(fp_line
-			(start 1 -0.96)
-			(end -1.685 -0.96)
+			(start 1 -0.88)
+			(end -1.685 -0.88)
 			(stroke
 				(width 0.12)
 				(type solid)
@@ -58738,11 +58738,11 @@
 			)
 		)
 	)
-	(footprint "LED_SMD:LED_0805_2012Metric"
+	(footprint "xtech:LED_0805_2012Metric_P2mm"
 		(layer "F.Cu")
 		(uuid "9340e9e8-30a7-4fba-843d-235971a2fe05")
 		(at 119.9 155)
-		(descr "LED SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC_7351 nominal, (Body size source: https://docs.google.com/spreadsheets/d/1BsfQQcO9C6DZCsRaXUlFlo91Tg2WpOkGARC1WS5S8t0/edit?usp=sharing), generated with kicad-footprint-generator")
+		(descr "LED 0805 for 2 mm row pitch, reduced vertical silk extent. Derived from KiCad LED_SMD:LED_0805_2012Metric, KiCad Library team, CC-BY-SA-4.0 with exception (https://www.kicad.org/libraries/license/).")
 		(tags "LED")
 		(property "Reference" "D5"
 			(at 0 -1.65 0)
@@ -59470,8 +59470,8 @@
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
-			(start -1.685 -0.96)
-			(end -1.685 0.96)
+			(start -1.685 -0.88)
+			(end -1.685 0.88)
 			(stroke
 				(width 0.12)
 				(type solid)
@@ -59480,8 +59480,8 @@
 			(uuid "2172160b-0cd4-45ce-ae00-394002c54d4b")
 		)
 		(fp_line
-			(start -1.685 0.96)
-			(end 1 0.96)
+			(start -1.685 0.88)
+			(end 1 0.88)
 			(stroke
 				(width 0.12)
 				(type solid)
@@ -59490,8 +59490,8 @@
 			(uuid "7e25912d-f13c-40e5-9681-735e1a49047a")
 		)
 		(fp_line
-			(start 1 -0.96)
-			(end -1.685 -0.96)
+			(start 1 -0.88)
+			(end -1.685 -0.88)
 			(stroke
 				(width 0.12)
 				(type solid)
@@ -70116,7 +70116,7 @@
 	(footprint "kibuzzard-69CEEB52"
 		(layer "F.Cu")
 		(uuid "9dbcc237-1dea-48ad-8dd1-6d91aa1fc8b9")
-		(at 72.3 192.9)
+		(at 74.1 192.9)
 		(descr "Generated with KiBuzzard")
 		(tags "kb_params=eyJBbGlnbm1lbnRDaG9pY2UiOiAiQ2VudGVyIiwgIkNhcExlZnRDaG9pY2UiOiAiIiwgIkNhcFJpZ2h0Q2hvaWNlIjogIiIsICJGb250Q29tYm9Cb3giOiAiRE1TYW5zLUJvbGQiLCAiSGVpZ2h0Q3RybCI6IDAuOCwgIkxheWVyQ29tYm9Cb3giOiAiRi5TaWxrUyIsICJMaW5lU3BhY2luZ0N0cmwiOiAxLjIsICJNdWx0aUxpbmVUZXh0IjogIk9ubHkgdXNlIHRoaXMgYm9hcmRcbndpdGggZnVsbHkgcHJvdGVjdGVkXG5iYXR0ZXJ5IHBhY2tzISIsICJQYWRkaW5nQm90dG9tQ3RybCI6IDEuMCwgIlBhZGRpbmdMZWZ0Q3RybCI6IDIuNSwgIlBhZGRpbmdSaWdodEN0cmwiOiAyLjUsICJQYWRkaW5nVG9wQ3RybCI6IDIuMCwgIldpZHRoQ3RybCI6IDAuMCwgImFkdmFuY2VkQ2hlY2tib3giOiB0cnVlLCAiaW5saW5lRm9ybWF0VGV4dGJveCI6IGZhbHNlLCAibGluZW92ZXJTdHlsZUNob2ljZSI6ICJTcXVhcmUiLCAibGluZW92ZXJUaGlja25lc3NDdHJsIjogMX0=")
 		(property "Reference" "kibuzzard-69CEEB52"
@@ -110945,11 +110945,11 @@
 			)
 		)
 	)
-	(footprint "LED_SMD:LED_0805_2012Metric"
+	(footprint "xtech:LED_0805_2012Metric_P2mm"
 		(layer "F.Cu")
 		(uuid "f1eea5db-9d1d-4860-8991-4fc6f2b8276c")
 		(at 119.9 157)
-		(descr "LED SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC_7351 nominal, (Body size source: https://docs.google.com/spreadsheets/d/1BsfQQcO9C6DZCsRaXUlFlo91Tg2WpOkGARC1WS5S8t0/edit?usp=sharing), generated with kicad-footprint-generator")
+		(descr "LED 0805 for 2 mm row pitch, reduced vertical silk extent. Derived from KiCad LED_SMD:LED_0805_2012Metric, KiCad Library team, CC-BY-SA-4.0 with exception (https://www.kicad.org/libraries/license/).")
 		(tags "LED")
 		(property "Reference" "D6"
 			(at 0 -1.65 0)
@@ -111677,8 +111677,8 @@
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
-			(start -1.685 -0.96)
-			(end -1.685 0.96)
+			(start -1.685 -0.88)
+			(end -1.685 0.88)
 			(stroke
 				(width 0.12)
 				(type solid)
@@ -111687,8 +111687,8 @@
 			(uuid "520d1c50-8fa8-4841-a14f-b2c62b737ebf")
 		)
 		(fp_line
-			(start -1.685 0.96)
-			(end 1 0.96)
+			(start -1.685 0.88)
+			(end 1 0.88)
 			(stroke
 				(width 0.12)
 				(type solid)
@@ -111697,8 +111697,8 @@
 			(uuid "fc24a775-1009-4565-9e0e-1202b3bb0bc2")
 		)
 		(fp_line
-			(start 1 -0.96)
-			(end -1.685 -0.96)
+			(start 1 -0.88)
+			(end -1.685 -0.88)
 			(stroke
 				(width 0.12)
 				(type solid)
@@ -115281,7 +115281,7 @@
 	)
 	(gr_poly
 		(pts
-			(xy 65.6 192.977813) (xy 65.44125 192.977813) (xy 65.44125 192.580938) (xy 65.6 192.580938)
+			(xy 67.4 192.977813) (xy 67.24125 192.977813) (xy 67.24125 192.580938) (xy 67.4 192.580938)
 		)
 		(stroke
 			(width -0.000001)
@@ -115330,9 +115330,9 @@
 	)
 	(gr_poly
 		(pts
-			(xy 66.39375 193.454063) (xy 64.6475 193.454063) (xy 64.739408 193.295313) (xy 64.921344 193.295313)
-			(xy 66.119906 193.295313) (xy 65.520625 192.263438) (xy 64.921344 193.295313) (xy 64.739408 193.295313)
-			(xy 65.520625 191.945938)
+			(xy 68.19375 193.454063) (xy 66.4475 193.454063) (xy 66.539408 193.295313) (xy 66.721344 193.295313)
+			(xy 67.919906 193.295313) (xy 67.320625 192.263438) (xy 66.721344 193.295313) (xy 66.539408 193.295313)
+			(xy 67.320625 191.945938)
 		)
 		(stroke
 			(width -0.000001)
@@ -115403,38 +115403,38 @@
 	)
 	(gr_poly
 		(pts
-			(xy 65.524799 193.057277) (xy 65.528888 193.057545) (xy 65.532892 193.05799) (xy 65.53681 193.058614)
-			(xy 65.540643 193.059417) (xy 65.544391 193.060397) (xy 65.548054 193.061556) (xy 65.551631 193.062893)
-			(xy 65.555123 193.064408) (xy 65.55853 193.066102) (xy 65.561851 193.067974) (xy 65.565087 193.070024)
-			(xy 65.568238 193.072253) (xy 65.571304 193.07466) (xy 65.574284 193.077245) (xy 65.57718 193.080008)
-			(xy 65.579943 193.082903) (xy 65.582528 193.085884) (xy 65.584935 193.08895) (xy 65.587164 193.0921)
-			(xy 65.589214 193.095337) (xy 65.591086 193.098658) (xy 65.59278 193.102065) (xy 65.594295 193.105557)
-			(xy 65.595632 193.109134) (xy 65.596791 193.112797) (xy 65.597771 193.116545) (xy 65.598574 193.120378)
-			(xy 65.599198 193.124296) (xy 65.599643 193.1283) (xy 65.599911 193.132389) (xy 65.6 193.136563)
-			(xy 65.599911 193.140737) (xy 65.599643 193.144826) (xy 65.599198 193.14883) (xy 65.598574 193.152748)
-			(xy 65.597771 193.156581) (xy 65.596791 193.160329) (xy 65.595632 193.163992) (xy 65.594295 193.167569)
-			(xy 65.59278 193.171061) (xy 65.591086 193.174468) (xy 65.589214 193.177789) (xy 65.587164 193.181025)
-			(xy 65.584935 193.184176) (xy 65.582528 193.187242) (xy 65.579943 193.190222) (xy 65.57718 193.193118)
-			(xy 65.574284 193.195881) (xy 65.571304 193.198466) (xy 65.568238 193.200873) (xy 65.565087 193.203102)
-			(xy 65.561851 193.205152) (xy 65.55853 193.207024) (xy 65.555123 193.208717) (xy 65.551631 193.210233)
-			(xy 65.548054 193.21157) (xy 65.544391 193.212729) (xy 65.540643 193.213709) (xy 65.53681 193.214512)
-			(xy 65.532892 193.215136) (xy 65.528888 193.215581) (xy 65.524799 193.215849) (xy 65.520625 193.215938)
-			(xy 65.516451 193.215849) (xy 65.512362 193.215581) (xy 65.508358 193.215136) (xy 65.50444 193.214512)
-			(xy 65.500607 193.213709) (xy 65.496859 193.212729) (xy 65.493196 193.21157) (xy 65.489619 193.210233)
-			(xy 65.486127 193.208717) (xy 65.48272 193.207024) (xy 65.479399 193.205152) (xy 65.476163 193.203102)
-			(xy 65.473012 193.200873) (xy 65.469946 193.198466) (xy 65.466965 193.195881) (xy 65.46407 193.193118)
-			(xy 65.461307 193.190222) (xy 65.458722 193.187242) (xy 65.456315 193.184176) (xy 65.454086 193.181025)
-			(xy 65.452036 193.177789) (xy 65.450164 193.174468) (xy 65.44847 193.171061) (xy 65.446955 193.167569)
-			(xy 65.445618 193.163992) (xy 65.444459 193.160329) (xy 65.443479 193.156581) (xy 65.442676 193.152748)
-			(xy 65.442052 193.14883) (xy 65.441607 193.144826) (xy 65.441339 193.140737) (xy 65.44125 193.136563)
-			(xy 65.441339 193.132389) (xy 65.441607 193.1283) (xy 65.442052 193.124296) (xy 65.442676 193.120378)
-			(xy 65.443479 193.116545) (xy 65.444459 193.112797) (xy 65.445618 193.109134) (xy 65.446955 193.105557)
-			(xy 65.44847 193.102065) (xy 65.450164 193.098658) (xy 65.452036 193.095337) (xy 65.454086 193.0921)
-			(xy 65.456315 193.08895) (xy 65.458722 193.085884) (xy 65.461307 193.082903) (xy 65.46407 193.080008)
-			(xy 65.466965 193.077245) (xy 65.469946 193.07466) (xy 65.473012 193.072253) (xy 65.476163 193.070024)
-			(xy 65.479399 193.067974) (xy 65.48272 193.066102) (xy 65.486127 193.064408) (xy 65.489619 193.062893)
-			(xy 65.493196 193.061556) (xy 65.496859 193.060397) (xy 65.500607 193.059417) (xy 65.50444 193.058614)
-			(xy 65.508358 193.05799) (xy 65.512362 193.057545) (xy 65.516451 193.057277) (xy 65.520625 193.057188)
+			(xy 67.324799 193.057277) (xy 67.328888 193.057545) (xy 67.332892 193.05799) (xy 67.33681 193.058614)
+			(xy 67.340643 193.059417) (xy 67.344391 193.060397) (xy 67.348054 193.061556) (xy 67.351631 193.062893)
+			(xy 67.355123 193.064408) (xy 67.35853 193.066102) (xy 67.361851 193.067974) (xy 67.365087 193.070024)
+			(xy 67.368238 193.072253) (xy 67.371304 193.07466) (xy 67.374284 193.077245) (xy 67.37718 193.080008)
+			(xy 67.379943 193.082903) (xy 67.382528 193.085884) (xy 67.384935 193.08895) (xy 67.387164 193.0921)
+			(xy 67.389214 193.095337) (xy 67.391086 193.098658) (xy 67.39278 193.102065) (xy 67.394295 193.105557)
+			(xy 67.395632 193.109134) (xy 67.396791 193.112797) (xy 67.397771 193.116545) (xy 67.398574 193.120378)
+			(xy 67.399198 193.124296) (xy 67.399643 193.1283) (xy 67.399911 193.132389) (xy 67.4 193.136563)
+			(xy 67.399911 193.140737) (xy 67.399643 193.144826) (xy 67.399198 193.14883) (xy 67.398574 193.152748)
+			(xy 67.397771 193.156581) (xy 67.396791 193.160329) (xy 67.395632 193.163992) (xy 67.394295 193.167569)
+			(xy 67.39278 193.171061) (xy 67.391086 193.174468) (xy 67.389214 193.177789) (xy 67.387164 193.181025)
+			(xy 67.384935 193.184176) (xy 67.382528 193.187242) (xy 67.379943 193.190222) (xy 67.37718 193.193118)
+			(xy 67.374284 193.195881) (xy 67.371304 193.198466) (xy 67.368238 193.200873) (xy 67.365087 193.203102)
+			(xy 67.361851 193.205152) (xy 67.35853 193.207024) (xy 67.355123 193.208717) (xy 67.351631 193.210233)
+			(xy 67.348054 193.21157) (xy 67.344391 193.212729) (xy 67.340643 193.213709) (xy 67.33681 193.214512)
+			(xy 67.332892 193.215136) (xy 67.328888 193.215581) (xy 67.324799 193.215849) (xy 67.320625 193.215938)
+			(xy 67.316451 193.215849) (xy 67.312362 193.215581) (xy 67.308358 193.215136) (xy 67.30444 193.214512)
+			(xy 67.300607 193.213709) (xy 67.296859 193.212729) (xy 67.293196 193.21157) (xy 67.289619 193.210233)
+			(xy 67.286127 193.208717) (xy 67.28272 193.207024) (xy 67.279399 193.205152) (xy 67.276163 193.203102)
+			(xy 67.273012 193.200873) (xy 67.269946 193.198466) (xy 67.266965 193.195881) (xy 67.26407 193.193118)
+			(xy 67.261307 193.190222) (xy 67.258722 193.187242) (xy 67.256315 193.184176) (xy 67.254086 193.181025)
+			(xy 67.252036 193.177789) (xy 67.250164 193.174468) (xy 67.24847 193.171061) (xy 67.246955 193.167569)
+			(xy 67.245618 193.163992) (xy 67.244459 193.160329) (xy 67.243479 193.156581) (xy 67.242676 193.152748)
+			(xy 67.242052 193.14883) (xy 67.241607 193.144826) (xy 67.241339 193.140737) (xy 67.24125 193.136563)
+			(xy 67.241339 193.132389) (xy 67.241607 193.1283) (xy 67.242052 193.124296) (xy 67.242676 193.120378)
+			(xy 67.243479 193.116545) (xy 67.244459 193.112797) (xy 67.245618 193.109134) (xy 67.246955 193.105557)
+			(xy 67.24847 193.102065) (xy 67.250164 193.098658) (xy 67.252036 193.095337) (xy 67.254086 193.0921)
+			(xy 67.256315 193.08895) (xy 67.258722 193.085884) (xy 67.261307 193.082903) (xy 67.26407 193.080008)
+			(xy 67.266965 193.077245) (xy 67.269946 193.07466) (xy 67.273012 193.072253) (xy 67.276163 193.070024)
+			(xy 67.279399 193.067974) (xy 67.28272 193.066102) (xy 67.286127 193.064408) (xy 67.289619 193.062893)
+			(xy 67.293196 193.061556) (xy 67.296859 193.060397) (xy 67.300607 193.059417) (xy 67.30444 193.058614)
+			(xy 67.308358 193.05799) (xy 67.312362 193.057545) (xy 67.316451 193.057277) (xy 67.320625 193.057188)
 		)
 		(stroke
 			(width -0.000001)
