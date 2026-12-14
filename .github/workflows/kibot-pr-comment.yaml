@@ -18,4 +18,4 @@ jobs:
       group: kibot-comment-${{ github.event.workflow_run.head_repository.id }}-${{ github.event.workflow_run.head_branch }}
       cancel-in-progress: true
     steps:
-      - uses: xtech/kicad-diff-action/comment@5dd6f02dacebcc16a2ae77be12b168d2cec3cba8
+      - uses: xtech/kicad-diff-action/comment@main
