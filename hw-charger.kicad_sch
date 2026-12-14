@@ -9,7 +9,7 @@
 		(date "2026-04-03")
 		(rev "v0.1.0")
 		(company "x-tech")
-		(comment 1 "https://github.com/xtech/hw-charger")
+		(comment 1 "https://github.com/xtech/hw-module-charger")
 		(comment 2 "License CC BY 4.0")
 	)
 	(lib_symbols
@@ -22453,7 +22453,7 @@
 		(instances
 			(project "hw-charger"
 				(path "/e12e8a63-1d1b-4736-9aba-a87a258b2b11"
-					(page "4")
+					(page "2")
 				)
 			)
 		)

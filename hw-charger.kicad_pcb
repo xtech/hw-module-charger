@@ -12,7 +12,7 @@
 		(date "2026-04-03")
 		(rev "v0.1.0")
 		(company "x-tech")
-		(comment 1 "https://github.com/xtech/hw-charger")
+		(comment 1 "https://github.com/xtech/hw-module-charger")
 		(comment 2 "License CC BY 4.0")
 	)
 	(layers
@@ -12367,7 +12367,7 @@
 				)
 			)
 		)
-		(property "Value" "12.1k 1%"
+		(property "Value" "12.1k 0.1%"
 			(at 0 1.43 270)
 			(layer "F.Fab")
 			(uuid "cfdfb624-d33d-4fba-88d1-b2ae24306bf6")
@@ -12378,7 +12378,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/46d7760c582640714d605308a25a220a.pdf?productCode=C860095"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -12391,7 +12391,7 @@
 				)
 			)
 		)
-		(property "Description" "Resistor"
+		(property "Description" "Thin film, ±10 ppm/°C, 100 mW, 0603"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -12404,7 +12404,7 @@
 				)
 			)
 		)
-		(property "JLC" "C22864"
+		(property "JLC" "C860095"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -12989,7 +12989,7 @@
 				)
 			)
 		)
-		(property "Manufacturer_Name" ""
+		(property "Manufacturer_Name" "YAGEO"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -13002,7 +13002,7 @@
 				)
 			)
 		)
-		(property "Manufacturer_Part_Number" ""
+		(property "Manufacturer_Part_Number" "RT0603BRB0712K1L"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -17811,7 +17811,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/74181970cd14b8fc9b92adea3fbf509f.pdf?productCode=C278545"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -18422,7 +18422,7 @@
 				)
 			)
 		)
-		(property "Manufacturer_Name" ""
+		(property "Manufacturer_Name" "PANASONIC"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -18435,7 +18435,7 @@
 				)
 			)
 		)
-		(property "Manufacturer_Part_Number" ""
+		(property "Manufacturer_Part_Number" "ERA3AEB224V"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -20490,7 +20490,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/46d7760c582640714d605308a25a220a.pdf?productCode=C860252"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -20503,7 +20503,7 @@
 				)
 			)
 		)
-		(property "Description" "Resistor"
+		(property "Description" "Thin film, ±10 ppm/°C, 100 mW, 0603"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -20516,7 +20516,7 @@
 				)
 			)
 		)
-		(property "JLC" "C705752"
+		(property "JLC" "C860252"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -21101,7 +21101,7 @@
 				)
 			)
 		)
-		(property "Manufacturer_Name" ""
+		(property "Manufacturer_Name" "YAGEO"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -21114,7 +21114,7 @@
 				)
 			)
 		)
-		(property "Manufacturer_Part_Number" ""
+		(property "Manufacturer_Part_Number" "RT0603BRB07249KL"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -49878,7 +49878,7 @@
 				)
 			)
 		)
-		(property "Value" "16.2k 1%"
+		(property "Value" "16.5k 0.1%"
 			(at 0 1.43 270)
 			(layer "F.Fab")
 			(uuid "c0e8507c-8b89-4851-a7fe-fba1d1b1ea26")
@@ -49889,7 +49889,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/46d7760c582640714d605308a25a220a.pdf?productCode=C728584"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -49902,7 +49902,7 @@
 				)
 			)
 		)
-		(property "Description" "Resistor"
+		(property "Description" "Thin film, ±25 ppm/°C, 100 mW, 0603"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -49915,7 +49915,7 @@
 				)
 			)
 		)
-		(property "JLC" "C22885"
+		(property "JLC" "C728584"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -50500,7 +50500,7 @@
 				)
 			)
 		)
-		(property "Manufacturer_Name" ""
+		(property "Manufacturer_Name" "YAGEO"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -50513,7 +50513,7 @@
 				)
 			)
 		)
-		(property "Manufacturer_Part_Number" ""
+		(property "Manufacturer_Part_Number" "RT0603BRD0716K5L"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -89531,7 +89531,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/46d7760c582640714d605308a25a220a.pdf?productCode=C723637"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -89544,7 +89544,7 @@
 				)
 			)
 		)
-		(property "Description" "Resistor"
+		(property "Description" "Thin film, ±25 ppm/°C, 100 mW, 0603"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -89557,7 +89557,7 @@
 				)
 			)
 		)
-		(property "JLC" "C4184"
+		(property "JLC" "C723637"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -90142,7 +90142,7 @@
 				)
 			)
 		)
-		(property "Manufacturer_Name" ""
+		(property "Manufacturer_Name" "YAGEO"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -90155,7 +90155,7 @@
 				)
 			)
 		)
-		(property "Manufacturer_Part_Number" ""
+		(property "Manufacturer_Part_Number" "RT0603BRD0720KL"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -107132,7 +107132,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/19fb9d121ec124c867093c26b2505da9.pdf?productCode=C2692707"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -107145,7 +107145,7 @@
 				)
 			)
 		)
-		(property "Description" "Resistor"
+		(property "Description" "Thin film, ±10 ppm/°C, 100 mW, 0603"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -107743,7 +107743,7 @@
 				)
 			)
 		)
-		(property "Manufacturer_Name" ""
+		(property "Manufacturer_Name" "RESI"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -107756,7 +107756,7 @@
 				)
 			)
 		)
-		(property "Manufacturer_Part_Number" ""
+		(property "Manufacturer_Part_Number" "PTFR0603B15K0N9"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")

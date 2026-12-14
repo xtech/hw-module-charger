@@ -3,13 +3,13 @@
 	(generator "eeschema")
 	(generator_version "10.0")
 	(uuid "28dc289b-2dcc-4bf5-8f4d-b88a79252516")
-	(paper "A3")
+	(paper "User" 520 297)
 	(title_block
 		(title "Charger")
 		(date "2026-04-03")
 		(rev "v0.1.0")
 		(company "x-tech")
-		(comment 1 "https://github.com/xtech/hw-charger")
+		(comment 1 "https://github.com/xtech/hw-module-charger")
 		(comment 2 "License CC BY 4.0")
 	)
 	(lib_symbols
@@ -4152,7 +4152,18 @@
 			(embedded_fonts no)
 		)
 	)
-	(text "6S\nRBot = 16.2 kOhms gives 4.15V cell end voltage."
+	(text "J2   Select exactly one pair with all power disconnected.\nNominal pack and average cell voltages at reset use 1.536 V FB and 33 ohms FBG.\nVerify CV and individual cell protection before connecting a pack."
+		(exclude_from_sim no)
+		(at 349.25 182.88 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "1fa447c0-6afb-422e-9dc1-498f03d72308")
+	)
+	(text "6S   J2 3-4\n24.669 V pack / 4.112 V avg."
 		(exclude_from_sim no)
 		(at 291.338 233.172 0)
 		(effects
@@ -4173,9 +4184,9 @@
 		)
 		(uuid "cace6e0d-be9e-4cb7-875a-edfd80343624")
 	)
-	(text "Custom"
+	(text "Custom   JP3 open\nLeave R95 and R96 unpopulated."
 		(exclude_from_sim no)
-		(at 451.358 234.442 0)
+		(at 451.358 233.172 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -4184,9 +4195,9 @@
 		)
 		(uuid "cbbc2fd6-c6d1-4813-ac80-41c70c1ebeb0")
 	)
-	(text "7S\nRBot = 14.04 kOhms gives 4.12V cell end voltage.\n14.04 = 220k and 15k in parallel"
+	(text "7S   J2 5-6\n28.708 V pack / 4.101 V avg."
 		(exclude_from_sim no)
-		(at 347.218 234.442 0)
+		(at 347.218 233.172 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -4195,7 +4206,7 @@
 		)
 		(uuid "d6903d70-0af1-4867-bab0-8a331ccf096a")
 	)
-	(text "5S\nRBot = 20.0 kOhms gives 4.14V cell end voltage."
+	(text "5S   J2 1-2\n20.628 V pack / 4.126 V avg."
 		(exclude_from_sim no)
 		(at 239.268 233.172 0)
 		(effects
@@ -4206,9 +4217,9 @@
 		)
 		(uuid "e87a2c1d-c3c6-4cd5-a7e7-2d3b0a0d9863")
 	)
-	(text "8S\nRBot = 12.1 kOhms gives 4.15V cell end voltage.\n"
+	(text "8S   J2 7-8\n33.059 V pack / 4.132 V avg."
 		(exclude_from_sim no)
-		(at 399.288 234.442 0)
+		(at 399.288 233.172 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -16301,7 +16312,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/19fb9d121ec124c867093c26b2505da9.pdf?productCode=C2692707"
 			(at 365.76 215.9 0)
 			(hide yes)
 			(show_name no)
@@ -16312,7 +16323,7 @@
 				)
 			)
 		)
-		(property "Description" "Resistor"
+		(property "Description" "Thin film, ±10 ppm/°C, 100 mW, 0603"
 			(at 365.76 215.9 0)
 			(hide yes)
 			(show_name no)
@@ -16807,7 +16818,7 @@
 				)
 			)
 		)
-		(property "Manufacturer_Name" ""
+		(property "Manufacturer_Name" "RESI"
 			(at 365.76 215.9 0)
 			(hide yes)
 			(show_name no)
@@ -16818,7 +16829,7 @@
 				)
 			)
 		)
-		(property "Manufacturer_Part_Number" ""
+		(property "Manufacturer_Part_Number" "PTFR0603B15K0N9"
 			(at 365.76 215.9 0)
 			(hide yes)
 			(show_name no)
@@ -20643,7 +20654,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "16.2k 1%"
+		(property "Value" "16.5k 0.1%"
 			(at 294.64 215.8999 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20665,7 +20676,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/46d7760c582640714d605308a25a220a.pdf?productCode=C728584"
 			(at 292.1 214.63 0)
 			(hide yes)
 			(show_name no)
@@ -20676,7 +20687,7 @@
 				)
 			)
 		)
-		(property "Description" "Resistor"
+		(property "Description" "Thin film, ±25 ppm/°C, 100 mW, 0603"
 			(at 292.1 214.63 0)
 			(hide yes)
 			(show_name no)
@@ -20687,7 +20698,7 @@
 				)
 			)
 		)
-		(property "JLC" "C22885"
+		(property "JLC" "C728584"
 			(at 292.1 214.63 0)
 			(hide yes)
 			(show_name no)
@@ -21171,7 +21182,7 @@
 				)
 			)
 		)
-		(property "Manufacturer_Name" ""
+		(property "Manufacturer_Name" "YAGEO"
 			(at 292.1 214.63 0)
 			(hide yes)
 			(show_name no)
@@ -21182,7 +21193,7 @@
 				)
 			)
 		)
-		(property "Manufacturer_Part_Number" ""
+		(property "Manufacturer_Part_Number" "RT0603BRD0716K5L"
 			(at 292.1 214.63 0)
 			(hide yes)
 			(show_name no)
@@ -21906,7 +21917,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "12.1k 1%"
+		(property "Value" "12.1k 0.1%"
 			(at 402.59 217.1699 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21928,7 +21939,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/46d7760c582640714d605308a25a220a.pdf?productCode=C860095"
 			(at 400.05 215.9 0)
 			(hide yes)
 			(show_name no)
@@ -21939,7 +21950,7 @@
 				)
 			)
 		)
-		(property "Description" "Resistor"
+		(property "Description" "Thin film, ±10 ppm/°C, 100 mW, 0603"
 			(at 400.05 215.9 0)
 			(hide yes)
 			(show_name no)
@@ -21950,7 +21961,7 @@
 				)
 			)
 		)
-		(property "JLC" "C22864"
+		(property "JLC" "C860095"
 			(at 400.05 215.9 0)
 			(hide yes)
 			(show_name no)
@@ -22434,7 +22445,7 @@
 				)
 			)
 		)
-		(property "Manufacturer_Name" ""
+		(property "Manufacturer_Name" "YAGEO"
 			(at 400.05 215.9 0)
 			(hide yes)
 			(show_name no)
@@ -22445,7 +22456,7 @@
 				)
 			)
 		)
-		(property "Manufacturer_Part_Number" ""
+		(property "Manufacturer_Part_Number" "RT0603BRB0712K1L"
 			(at 400.05 215.9 0)
 			(hide yes)
 			(show_name no)
@@ -26263,7 +26274,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/46d7760c582640714d605308a25a220a.pdf?productCode=C860252"
 			(at 422.91 129.54 0)
 			(hide yes)
 			(show_name no)
@@ -26274,7 +26285,7 @@
 				)
 			)
 		)
-		(property "Description" "Resistor"
+		(property "Description" "Thin film, ±10 ppm/°C, 100 mW, 0603"
 			(at 422.91 129.54 0)
 			(hide yes)
 			(show_name no)
@@ -26285,7 +26296,7 @@
 				)
 			)
 		)
-		(property "JLC" "C705752"
+		(property "JLC" "C860252"
 			(at 422.91 129.54 0)
 			(hide yes)
 			(show_name no)
@@ -26769,7 +26780,7 @@
 				)
 			)
 		)
-		(property "Manufacturer_Name" ""
+		(property "Manufacturer_Name" "YAGEO"
 			(at 422.91 129.54 0)
 			(hide yes)
 			(show_name no)
@@ -26780,7 +26791,7 @@
 				)
 			)
 		)
-		(property "Manufacturer_Part_Number" ""
+		(property "Manufacturer_Part_Number" "RT0603BRB07249KL"
 			(at 422.91 129.54 0)
 			(hide yes)
 			(show_name no)
@@ -31164,7 +31175,7 @@
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 1 1)
 				)
 				(justify right)
 			)
@@ -33694,7 +33705,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/46d7760c582640714d605308a25a220a.pdf?productCode=C723637"
 			(at 240.03 214.63 0)
 			(hide yes)
 			(show_name no)
@@ -33705,7 +33716,7 @@
 				)
 			)
 		)
-		(property "Description" "Resistor"
+		(property "Description" "Thin film, ±25 ppm/°C, 100 mW, 0603"
 			(at 240.03 214.63 0)
 			(hide yes)
 			(show_name no)
@@ -33716,7 +33727,7 @@
 				)
 			)
 		)
-		(property "JLC" "C4184"
+		(property "JLC" "C723637"
 			(at 240.03 214.63 0)
 			(hide yes)
 			(show_name no)
@@ -34200,7 +34211,7 @@
 				)
 			)
 		)
-		(property "Manufacturer_Name" ""
+		(property "Manufacturer_Name" "YAGEO"
 			(at 240.03 214.63 0)
 			(hide yes)
 			(show_name no)
@@ -34211,7 +34222,7 @@
 				)
 			)
 		)
-		(property "Manufacturer_Part_Number" ""
+		(property "Manufacturer_Part_Number" "RT0603BRD0720KL"
 			(at 240.03 214.63 0)
 			(hide yes)
 			(show_name no)
@@ -36976,7 +36987,7 @@
 		(fields_autoplaced yes)
 		(uuid "adfcc50d-d60e-40a1-91f9-23fd94be883d")
 		(property "Reference" "C12"
-			(at 403.86 135.8899 0)
+			(at 410.21 118.11 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -36987,7 +36998,7 @@
 			)
 		)
 		(property "Value" "100nF@50V"
-			(at 403.86 138.4299 0)
+			(at 410.21 120.65 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -42342,7 +42353,7 @@
 			)
 		)
 		(property "Value" "SolderJumper_2_Open"
-			(at 314.96 184.1499 90)
+			(at 314.96 190.5 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -47042,25 +47053,25 @@
 		(fields_autoplaced yes)
 		(uuid "c6ce4f0a-2674-4954-9963-eca6ba34dcd2")
 		(property "Reference" "J2"
-			(at 307.34 182.8799 90)
+			(at 293.37 181.61 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify right)
+				(justify left)
 			)
 		)
 		(property "Value" "Conn_02x04_Odd_Even"
-			(at 307.34 185.4199 90)
+			(at 293.37 184.15 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify right)
+				(justify left)
 			)
 		)
 		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_2x04_P2.54mm_Vertical"
@@ -48163,7 +48174,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/74181970cd14b8fc9b92adea3fbf509f.pdf?productCode=C278545"
 			(at 347.98 215.9 0)
 			(hide yes)
 			(show_name no)
@@ -48669,7 +48680,7 @@
 				)
 			)
 		)
-		(property "Manufacturer_Name" ""
+		(property "Manufacturer_Name" "PANASONIC"
 			(at 347.98 215.9 0)
 			(hide yes)
 			(show_name no)
@@ -48680,7 +48691,7 @@
 				)
 			)
 		)
-		(property "Manufacturer_Part_Number" ""
+		(property "Manufacturer_Part_Number" "ERA3AEB224V"
 			(at 347.98 215.9 0)
 			(hide yes)
 			(show_name no)
